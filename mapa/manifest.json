@@ -1,0 +1,99 @@
+{
+  "name": "Mapa vectorial de Catalunya per a Camins",
+  "version": "2026.12.19",
+  "dataDate": "2026-12-19",
+  "file": "catalunya.pmtiles",
+  "size": 230118237,
+  "sha256": "309907f5f4cf7c62da999c2ea3453788c325ef872c6213152f041ac1e01bf695",
+  "minZoom": 5,
+  "maxZoom": 14,
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL 1.0",
+  "chunks": [
+    {
+      "name": "mapa/catalunya.pmtiles.00",
+      "size": 16777216,
+      "sha256": "b42e5949c03f74b391f915fd5aa1032cbbd24c8b3b0bafdc425ee96b91801b9f",
+      "sha": "9eb9b8d90212a41d18cc9350513dc104733e2693"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.01",
+      "size": 16777216,
+      "sha256": "91315879c9acb0b878553883b4e07a401225a420e714fdac595b72cfcd961d6f",
+      "sha": "6780e1b4f7a42bc9a117f7826ef3edcf701df7d1"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.02",
+      "size": 16777216,
+      "sha256": "f5f05f0e010fd1bb0f9af0ebaed7c99ddf642fd898e80e031d119968bf5b4e08",
+      "sha": "ac2616469afe01f265957969b261dece93faba87"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.03",
+      "size": 16777216,
+      "sha256": "a17f8d908b9fc045db5207a916c3f07435608dca1efa4c2f94db0001a150281d",
+      "sha": "7a0c7cf227f50175a0e2f780347e6ca264a70de5"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.04",
+      "size": 16777216,
+      "sha256": "bbf8a6ee871fa94c56418447ead4a5aaaaab01ffc00eb4041b7b2f4868bba28d",
+      "sha": "d5a6d423c0d9507fc86d012deff156021aadfe39"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.05",
+      "size": 16777216,
+      "sha256": "1a6b58a0a1378cd9eac39e5dce0012d99d04c7501e572d28146a546bba98ddc4",
+      "sha": "ef50969112a284e8ade05c4b6a9abb72e30c1b46"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.06",
+      "size": 16777216,
+      "sha256": "ea68ad1afbcd21f6431e685c2efc6254a020ca81300c10ece6f014f4b0106833",
+      "sha": "3e2c380ef66813030546c79211258bb8a05d30c4"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.07",
+      "size": 16777216,
+      "sha256": "521e302c4cccdb0db0508c4ae1a56b08d1136dbbeaaffd2acb32922cf99be43f",
+      "sha": "725710ea2ef307e4c9adfd4deff9e0c414cb1c6e"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.08",
+      "size": 16777216,
+      "sha256": "8d68584043401685f744985560c35c47c32ca867c68965a3165b151fbbdce65e",
+      "sha": "bdb5e45409df07ef047706e5bdabd680b3c71ead"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.09",
+      "size": 16777216,
+      "sha256": "b1aa1f9cfa954018fdd9a3854d95f96cc430e3fff5140513fce476260fba9fcc",
+      "sha": "b3910a694ced7961b57681541c7d468746266f85"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.10",
+      "size": 16777216,
+      "sha256": "877a81b3cf851a46951be54ff3c05885e57c70572f5ce4e354b8e40ef2906e70",
+      "sha": "067416541c093cd40e6b9b07c0d031b944ca6b5e"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.11",
+      "size": 16777216,
+      "sha256": "d31a8e227bf10afdfa51710d2235b78336c156583355d9c54233b6d106de16cd",
+      "sha": "dded942132b4ae5d5825ff8542e0ea983fc0479a"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.12",
+      "size": 16777216,
+      "sha256": "200f11456e6081c3c50de1d7464eb0c8223668e88e1bab08668ed3a47d443707",
+      "sha": "d7a7b3cdfcc13d63ef7199f4a4d5f4e87a6d6bce"
+    },
+    {
+      "name": "mapa/catalunya.pmtiles.13",
+      "size": 12014429,
+      "sha256": "240765a470127915cb5e6f9c29344b69113894b124d9bb58e9ca0806a74b8361",
+      "sha": "8811f8c53c4cf66d4113ecd847aafa4cce95a927"
+    }
+  ],
+  "chunkSize": 16777216
+}
