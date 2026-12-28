@@ -1,10 +1,10 @@
 {
   "name": "Mapa vectorial net de Catalunya per a Camins i Bolets Explorador",
-  "version": "2026.12.19-net3",
+  "version": "2026.12.19-net4",
   "dataDate": "2026-12-19",
   "file": "catalunya-net.pmtiles",
-  "size": 155441924,
-  "sha256": "b3f0c7915d8d07c4c5b2c977484764843a9e993a36bf921408b938a8b5c5ae6d",
+  "size": 157237630,
+  "sha256": "2236ccd02b111b2181ef3a1a21402365e2507bf08a4977a2948b732dd2cb3286",
   "minZoom": 5,
   "maxZoom": 14,
   "attribution": "\u00a9 OpenStreetMap contributors",
@@ -13,62 +13,62 @@
     {
       "name": "mapa-net/catalunya-net.pmtiles.00",
       "size": 16777216,
-      "sha256": "ab181b86576f51d801a22506d828771fb0997c312a2b059ff64cd719ecef7d57",
-      "sha": "fa04f36fdc3ec88fce7e4e44d09da2e3bcf08fe4"
+      "sha256": "31ba421979aede47c4e84ac5b2b586daebe711a3893c0b49ec3f717a4df9bbc5",
+      "sha": "28fb1651135b8927c9117b21c88e4505eaeaa51a"
     },
     {
       "name": "mapa-net/catalunya-net.pmtiles.01",
       "size": 16777216,
-      "sha256": "4f2678d6e05c2ade86c1d5877e1664733fe20496d0ce01eef200a59b073ee8bc",
-      "sha": "92dc87786a211291c5bc9a0cc4c69bdc37f74f08"
+      "sha256": "f376b65b9be4caecddcf2f065136b2ecc61777b431c99c9d0f24ac5d700a4bc4",
+      "sha": "6e0e5a44232f972cd83968488a4ad279812127ea"
     },
     {
       "name": "mapa-net/catalunya-net.pmtiles.02",
       "size": 16777216,
-      "sha256": "fff0d4c88ae4ac4221b5bb52d9d7ccf3662e4a30ae3ea73eaabb1b4005383e63",
-      "sha": "b295485c55af3eb5546f200ccdc587cbbe91c291"
+      "sha256": "b183849e944f645bbe514f86c5688357b710102a74a542b0b823a95774b4da8a",
+      "sha": "2914d124067073fddc99c85b60a82739e273231d"
     },
     {
       "name": "mapa-net/catalunya-net.pmtiles.03",
       "size": 16777216,
-      "sha256": "3b23b5b24322c6f5d8de21e5fc0e7da069c1378dd1b96db09cde46f68757fd11",
-      "sha": "bec2d387af7980fe2de6faebb7c2768f207b52c3"
+      "sha256": "de627914d89fedfcd6a419f42db84a615fd57a3f7336880ed6b01e6b9b0be83e",
+      "sha": "72671a3c2f59059ca2bffa491c9a8b1c1e4d817a"
     },
     {
       "name": "mapa-net/catalunya-net.pmtiles.04",
       "size": 16777216,
-      "sha256": "3162242be9784bb3648902f058cc54a1c54bc74e66c898be5bc89bbbd12926a5",
-      "sha": "1ee3bbc8bf51bfc29363a92579fbc280355c5ac8"
+      "sha256": "98b8e5c12cd1ad99fc77bdc199c9630d863a2345e32be03ee351f75ccedc2b9c",
+      "sha": "3138209a72b8e63afef42ffd7dc8d9102141ea34"
     },
     {
       "name": "mapa-net/catalunya-net.pmtiles.05",
       "size": 16777216,
-      "sha256": "f6323e4c6773af48ca1acb362750c9ea93c68f2671aed27da9d7271e94fa4751",
-      "sha": "b52bca119d3e87cfb17c279bc672a72a15f5cc50"
+      "sha256": "19b4489f70a6df821b89828728a4e19ebb0b29f10a52373decceb4e9bd1ecc5f",
+      "sha": "6c4a0e9cd46b71bd13158769169b6bc52d53c991"
     },
     {
       "name": "mapa-net/catalunya-net.pmtiles.06",
       "size": 16777216,
-      "sha256": "cad67986d70cb75103adb5200797686056bcf8abf3742ac94f500daec564380c",
-      "sha": "d3073bd61d1e515348a70ab7364f0d927273cb78"
+      "sha256": "70572a382f1a919bb06ae10ba9ddb682fdffc9f9d716ff059319315996da82af",
+      "sha": "189afccffbcc95808bcc7a113ab700459657d6d9"
     },
     {
       "name": "mapa-net/catalunya-net.pmtiles.07",
       "size": 16777216,
-      "sha256": "34aea58f91c99983833570f2139225c2276b2f4076fe342c4a8feb68dff18e84",
-      "sha": "0c1cbac875d244cc6577b6b7ea8d315807d9b75f"
+      "sha256": "017f68a46a27c2f38f7b1bf6f27a85cb899d40b54240a0adaee08a5d9bf967e6",
+      "sha": "2bb139c95a1354c0921f943d4bb6f4887383948e"
     },
     {
       "name": "mapa-net/catalunya-net.pmtiles.08",
       "size": 16777216,
-      "sha256": "1f5931fb53668262584307cff17250ee12f962216e3b8ccfb8cb0b11bdc79816",
-      "sha": "c4360e6831b4d6e052f6411e5af7290371319906"
+      "sha256": "d4a4ec7bf6c821ea38fce22a18fdbd4cf8daf562f8ffdbca5071a68e90b8956e",
+      "sha": "0b30669731a7df7e48d9fa45d6f9979c5691f927"
     },
     {
       "name": "mapa-net/catalunya-net.pmtiles.09",
-      "size": 4446980,
-      "sha256": "8fe55a025befee29625eb0846d05689d7d0a32b1f5f1958c897ffd666bc2ceb8",
-      "sha": "b204b57625b15db3bc78d4666764e56544ba2aa7"
+      "size": 6242686,
+      "sha256": "9c32d3617789a8385fa3e8056a61b0c339806e33992f7c25f6851fd0a896322e",
+      "sha": "b363c1cbe03ec3bd4a6a37cfb456e355f9d2ca2e"
     }
   ]
 }
