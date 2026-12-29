@@ -70,5 +70,11 @@
       "sha256": "0d3713d2805af93c25632e12dba6b95ed3466b6066fb290fcf1f52e253b923ac",
       "sha": "478a208f34651cab4bddb3487c1fa770d09d03a2"
     }
-  ]
+  ],
+  "style": {
+    "name": "mapa-net/estil.json",
+    "size": 127752,
+    "sha256": "f0623b38bc25d1cc7c0dc51beb00f8e06f015d2a92509f284db9d3d4d9e49cf1",
+    "version": "2026.12.29-estil1"
+  }
 }
