@@ -1,0 +1,8048 @@
+{
+ "format": 1,
+ "version": "2026.12.29-estil1",
+ "origen": {
+  "bolets": "Bolets_Explorador_v1092.html, capes(dark), 16 capes",
+  "camins": "Camins_v55.html, capes(dark) i patroVec/patronsVec, 48 capes",
+  "nota": "Extracció única amb genera_estil.py; a partir d'ara aquest fitxer és la font de veritat de l'estil."
+ },
+ "panes": {
+  "tilePane": {
+   "nota": "pane per defecte de Leaflet"
+  },
+  "vecTop": {
+   "zIndex": 210,
+   "pointerEvents": "none",
+   "nomesPerfil": "camins"
+  },
+  "vecNoms": {
+   "zIndex": 459,
+   "pointerEvents": "none"
+  },
+  "nota": "Cada capa porta el seu pane a _pane; cal treure _pane abans de passar la capa a MapLibre."
+ },
+ "patterns": {
+  "imageId": "vec-pat-{tipus}-{tema}",
+  "temes": [
+   "clar",
+   "fosc"
+  ],
+  "llenc": [
+   64,
+   64
+  ],
+  "pixelRatio": 1.6,
+  "gruixLinia": 3,
+  "extremLinia": "round",
+  "colorFarcitIVora": "el mateix color del tipus i tema",
+  "punts": [
+   [
+    16,
+    18
+   ],
+   [
+    48,
+    18
+   ],
+   [
+    32,
+    50
+   ],
+   [
+    0,
+    50
+   ],
+   [
+    64,
+    50
+   ]
+  ],
+  "tipus": {
+   "conif": {
+    "color": {
+     "clar": "rgba(38,102,56,.82)",
+     "fosc": "rgba(140,205,150,.9)"
+    },
+    "forma": "conif"
+   },
+   "planif": {
+    "color": {
+     "clar": "rgba(64,132,62,.74)",
+     "fosc": "rgba(175,225,150,.85)"
+    },
+    "forma": "planif"
+   },
+   "mixt": {
+    "color": {
+     "clar": "rgba(50,118,60,.78)",
+     "fosc": "rgba(160,215,150,.88)"
+    },
+    "forma": "mixt"
+   },
+   "bosc": {
+    "color": {
+     "clar": "rgba(82,132,84,.58)",
+     "fosc": "rgba(155,195,150,.7)"
+    },
+    "forma": "bosc"
+   },
+   "matollar": {
+    "color": {
+     "clar": "rgba(100,132,62,.8)",
+     "fosc": "rgba(195,210,140,.85)"
+    },
+    "forma": "matollar"
+   },
+   "conreu": {
+    "color": {
+     "clar": "rgba(158,122,48,.82)",
+     "fosc": "rgba(220,195,120,.9)"
+    },
+    "forma": "conreu"
+   },
+   "prat": {
+    "color": {
+     "clar": "rgba(100,152,78,.68)",
+     "fosc": "rgba(175,210,140,.75)"
+    },
+    "forma": "prat"
+   },
+   "roca": {
+    "color": {
+     "clar": "rgba(132,116,92,.72)",
+     "fosc": "rgba(205,195,175,.8)"
+    },
+    "forma": "roca"
+   }
+  },
+  "formes": {
+   "conif": {
+    "poligon": [
+     [
+      0,
+      -11
+     ],
+     [
+      -7,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ],
+    "farcit": true,
+    "linies": [
+     [
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       10
+      ]
+     ]
+    ]
+   },
+   "planif": {
+    "cercle": {
+     "centre": [
+      0,
+      -4
+     ],
+     "radi": 7,
+     "farcit": true
+    },
+    "linies": [
+     [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       10
+      ]
+     ]
+    ]
+   },
+   "mixt": {
+    "alterna": [
+     "conif",
+     "planif"
+    ],
+    "regla": "índex de punt parell: conif; senar: planif"
+   },
+   "bosc": {
+    "cercle": {
+     "centre": [
+      0,
+      -2
+     ],
+     "radi": 5,
+     "farcit": true
+    },
+    "linies": [
+     [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       9
+      ]
+     ]
+    ]
+   },
+   "matollar": {
+    "corbesQuadratiques": [
+     {
+      "desDe": [
+       -7,
+       7
+      ],
+      "control": [
+       -9.8,
+       -2
+      ],
+      "finsA": [
+       -12.6,
+       -7
+      ]
+     },
+     {
+      "desDe": [
+       0,
+       7
+      ],
+      "control": [
+       0,
+       -2
+      ],
+      "finsA": [
+       0,
+       -7
+      ]
+     },
+     {
+      "desDe": [
+       7,
+       7
+      ],
+      "control": [
+       9.8,
+       -2
+      ],
+      "finsA": [
+       12.6,
+       -7
+      ]
+     }
+    ]
+   },
+   "conreu": {
+    "liniesDiagonalsAbsolutes": {
+     "iDesDe": -64,
+     "iFinsAExclos": 128,
+     "pas": 24,
+     "linia": "de [i,68] a [i+32,-4]"
+    }
+   },
+   "prat": {
+    "puntsExtra": [
+     [
+      16,
+      50
+     ],
+     [
+      48,
+      50
+     ],
+     [
+      32,
+      18
+     ]
+    ],
+    "linies": [
+     [
+      [
+       -5,
+       6
+      ],
+      [
+       -7.5,
+       -5
+      ]
+     ],
+     [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       -5
+      ]
+     ],
+     [
+      [
+       5,
+       6
+      ],
+      [
+       7.5,
+       -5
+      ]
+     ]
+    ]
+   },
+   "roca": {
+    "poligon": [
+     [
+      -7,
+      6
+     ],
+     [
+      0,
+      -6
+     ],
+     [
+      7,
+      6
+     ]
+    ],
+    "farcit": false,
+    "vora": true
+   }
+  },
+  "nota": "L'app ha de crear les 16 imatges (8 tipus x clar/fosc) abans d'afegir les capes vec-pat-* i respondre a styleimagemissing amb el mateix dibuix, com fa patronsVec."
+ },
+ "profiles": {
+  "bolets": {
+   "clar": [
+    {
+     "id": "vec-fons",
+     "_pane": "tilePane",
+     "type": "background",
+     "source": "vec-cat",
+     "paint": {
+      "background-color": "#f2efe4"
+     }
+    },
+    {
+     "id": "vec-terra",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "filter": [
+      "!",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-color": [
+       "match",
+       [
+        "get",
+        "kind"
+       ],
+       "wood",
+       "#c3dcb0",
+       "forest",
+       "#c3dcb0",
+       "scrub",
+       "#d8e6c2",
+       "heath",
+       "#d8e6c2",
+       "grassland",
+       "#e4edca",
+       "meadow",
+       "#e4edca",
+       "grass",
+       "#e4edca",
+       "park",
+       "#e4edca",
+       "nature_reserve",
+       "#d8e6c2",
+       "farmland",
+       "#f2ecc8",
+       "orchard",
+       "#f2ecc8",
+       "vineyard",
+       "#f2ecc8",
+       "residential",
+       "#efe6d8",
+       "industrial",
+       "#efe6d8",
+       "commercial",
+       "#efe6d8",
+       "retail",
+       "#efe6d8",
+       "rock",
+       "#e0d9ca",
+       "scree",
+       "#e0d9ca",
+       "beach",
+       "#f2e3b3",
+       "sand",
+       "#f2e3b3",
+       "wetland",
+       "#c4dfd8",
+       "glacier",
+       "#ffffff",
+       "#e9e6d5"
+      ],
+      "fill-opacity": 0.92
+     }
+    },
+    {
+     "id": "vec-protegits",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 5,
+     "filter": [
+      "any",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "nature_reserve",
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ],
+      [
+       "in",
+       [
+        "get",
+        "boundary"
+       ],
+       [
+        "literal",
+        [
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-color": "#2f9e57",
+      "fill-opacity": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       0.27,
+       7,
+       0.25,
+       9,
+       0.21,
+       11,
+       0.16,
+       13,
+       0.08,
+       15,
+       0.04,
+       17,
+       0.02
+      ]
+     }
+    },
+    {
+     "id": "vec-protegits-vora",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 5,
+     "filter": [
+      "any",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "nature_reserve",
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ],
+      [
+       "in",
+       [
+        "get",
+        "boundary"
+       ],
+       [
+        "literal",
+        [
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "line-join": "round",
+      "line-cap": "round"
+     },
+     "paint": {
+      "line-color": "#1e7d3c",
+      "line-opacity": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       0.8,
+       9,
+       0.75,
+       11,
+       0.6,
+       13,
+       0.4,
+       15,
+       0.25,
+       17,
+       0.18
+      ],
+      "line-dasharray": [
+       5,
+       2
+      ],
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       1.2,
+       8,
+       1.4,
+       11,
+       1.3,
+       14,
+       1.2
+      ]
+     }
+    },
+    {
+     "id": "vec-aigua",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "filter": [
+      "==",
+      [
+       "geometry-type"
+      ],
+      "Polygon"
+     ],
+     "paint": {
+      "fill-color": "#a9cfe8",
+      "fill-opacity": 0.95
+     }
+    },
+    {
+     "id": "vec-rius",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "filter": [
+      "==",
+      [
+       "geometry-type"
+      ],
+      "LineString"
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#5f9cc9",
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       7,
+       0.6,
+       11,
+       1.2,
+       14,
+       2.6,
+       17,
+       5
+      ]
+     }
+    },
+    {
+     "id": "vec-limits",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "boundaries",
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#7a5c96",
+      "line-opacity": 0.5,
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       1.2,
+       10,
+       1.6,
+       14,
+       2.2
+      ],
+      "line-dasharray": [
+       3,
+       2
+      ]
+     }
+    },
+    {
+     "id": "vec-noms-aigua",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "minzoom": 11,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "geometry-type"
+       ],
+       "LineString"
+      ]
+     ],
+     "layout": {
+      "symbol-placement": "line",
+      "symbol-spacing": 260,
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": 11,
+      "text-max-angle": 35,
+      "text-keep-upright": true,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#5f9cc9",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-noms-llacs",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "minzoom": 11,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "geometry-type"
+       ],
+       "Polygon"
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": 11,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#5f9cc9",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-serralades-menors",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "mountain_range"
+      ],
+      [
+       "!",
+       [
+        "in",
+        [
+         "get",
+         "name"
+        ],
+        [
+         "literal",
+         [
+          "Pirineus",
+          "Serralada del Prepirineu",
+          "Serralada Transversal",
+          "Serralada Prelitoral",
+          "Serralada Litoral",
+          "Montserrat",
+          "Montsant",
+          "Sant Llorenç del Munt",
+          "Massís de les Gavarres",
+          "Massís del Montgrí",
+          "Serra de Llaberia",
+          "Serra de la Mussara",
+          "Serra d'Ensija",
+          "Montsec d'Alsamora",
+          "Monsec de Rúbies",
+          "Serra del Mont-sec",
+          "Serra de Mont-rebei"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       10.5,
+       13,
+       12
+      ],
+      "text-max-width": 9,
+      "text-letter-spacing": 0.05,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": 2
+     },
+     "paint": {
+      "text-color": "#7a5c3e",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-noms-valls",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "valley"
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       10.5,
+       13,
+       12
+      ],
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": 3
+     },
+     "paint": {
+      "text-color": "#55604c",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.1
+     }
+    },
+    {
+     "id": "vec-serralades-mitjanes",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 10,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "mountain_range"
+      ],
+      [
+       "in",
+       [
+        "get",
+        "name"
+       ],
+       [
+        "literal",
+        [
+         "Montserrat",
+         "Montsant",
+         "Sant Llorenç del Munt",
+         "Massís de les Gavarres",
+         "Massís del Montgrí",
+         "Serra de Llaberia",
+         "Serra de la Mussara",
+         "Serra d'Ensija",
+         "Montsec d'Alsamora",
+         "Monsec de Rúbies",
+         "Serra del Mont-sec",
+         "Serra de Mont-rebei"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       10,
+       11,
+       11,
+       13,
+       13,
+       14
+      ],
+      "text-max-width": 9,
+      "text-letter-spacing": 0.08,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": 1
+     },
+     "paint": {
+      "text-color": "#7a5c3e",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.3
+     }
+    },
+    {
+     "id": "vec-serralades-principals",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 8,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "mountain_range"
+      ],
+      [
+       "in",
+       [
+        "get",
+        "name"
+       ],
+       [
+        "literal",
+        [
+         "Pirineus",
+         "Serralada del Prepirineu",
+         "Serralada Transversal",
+         "Serralada Prelitoral",
+         "Serralada Litoral"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       8,
+       12,
+       10,
+       13.5,
+       11,
+       15
+      ],
+      "text-max-width": 10,
+      "text-letter-spacing": 0.14,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": 0
+     },
+     "paint": {
+      "text-color": "#6b5a44",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.4
+     }
+    },
+    {
+     "id": "vec-noms-protegits",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 8,
+     "maxzoom": 15,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "any",
+       [
+        "in",
+        [
+         "get",
+         "kind"
+        ],
+        [
+         "literal",
+         [
+          "nature_reserve",
+          "protected_area",
+          "national_park"
+         ]
+        ]
+       ],
+       [
+        "in",
+        [
+         "get",
+         "boundary"
+        ],
+        [
+         "literal",
+         [
+          "protected_area",
+          "national_park"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       8,
+       10.5,
+       10,
+       11.5,
+       12,
+       12.5,
+       14,
+       13
+      ],
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "coalesce",
+       [
+        "to-number",
+        [
+         "get",
+         "protect_class"
+        ],
+        9
+       ],
+       9
+      ]
+     },
+     "paint": {
+      "text-color": "#14632e",
+      "text-opacity": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       8,
+       1,
+       12,
+       1,
+       13.5,
+       0.75,
+       15,
+       0.3
+      ],
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.6
+     }
+    },
+    {
+     "id": "vec-llocs",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "places",
+     "filter": [
+      "!",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "locality",
+         "isolated_dwelling"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         500000
+        ],
+        14,
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         90000
+        ],
+        12,
+        10
+       ],
+       8,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         500000
+        ],
+        17,
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         90000
+        ],
+        14.5,
+        12
+       ],
+       12,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         500000
+        ],
+        20,
+        16
+       ],
+       15,
+       20
+      ],
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "-",
+       0,
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ]
+      ]
+     },
+     "paint": {
+      "text-color": "#26302a",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.8
+     }
+    },
+    {
+     "id": "vec-llocs-menors",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "places",
+     "minzoom": 14,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "locality",
+        "isolated_dwelling"
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": 11,
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "-",
+       0,
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ]
+      ]
+     },
+     "paint": {
+      "text-color": "#26302a",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.5
+     }
+    }
+   ],
+   "fosc": [
+    {
+     "id": "vec-fons",
+     "_pane": "tilePane",
+     "type": "background",
+     "source": "vec-cat",
+     "paint": {
+      "background-color": "#141a20"
+     }
+    },
+    {
+     "id": "vec-terra",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "filter": [
+      "!",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-color": [
+       "match",
+       [
+        "get",
+        "kind"
+       ],
+       "wood",
+       "#1d3325",
+       "forest",
+       "#1d3325",
+       "scrub",
+       "#26382a",
+       "heath",
+       "#26382a",
+       "grassland",
+       "#2a3a2c",
+       "meadow",
+       "#2a3a2c",
+       "grass",
+       "#2a3a2c",
+       "park",
+       "#2a3a2c",
+       "nature_reserve",
+       "#26382a",
+       "farmland",
+       "#33392a",
+       "orchard",
+       "#33392a",
+       "vineyard",
+       "#33392a",
+       "residential",
+       "#2b3038",
+       "industrial",
+       "#2b3038",
+       "commercial",
+       "#2b3038",
+       "retail",
+       "#2b3038",
+       "rock",
+       "#3a3f45",
+       "scree",
+       "#3a3f45",
+       "beach",
+       "#4a4232",
+       "sand",
+       "#4a4232",
+       "wetland",
+       "#24404a",
+       "glacier",
+       "#b9c9d4",
+       "#222a24"
+      ],
+      "fill-opacity": 0.92
+     }
+    },
+    {
+     "id": "vec-protegits",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 5,
+     "filter": [
+      "any",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "nature_reserve",
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ],
+      [
+       "in",
+       [
+        "get",
+        "boundary"
+       ],
+       [
+        "literal",
+        [
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-color": "#35a05f",
+      "fill-opacity": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       0.27,
+       7,
+       0.25,
+       9,
+       0.21,
+       11,
+       0.16,
+       13,
+       0.08,
+       15,
+       0.04,
+       17,
+       0.02
+      ]
+     }
+    },
+    {
+     "id": "vec-protegits-vora",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 5,
+     "filter": [
+      "any",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "nature_reserve",
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ],
+      [
+       "in",
+       [
+        "get",
+        "boundary"
+       ],
+       [
+        "literal",
+        [
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "line-join": "round",
+      "line-cap": "round"
+     },
+     "paint": {
+      "line-color": "#6fd695",
+      "line-opacity": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       0.8,
+       9,
+       0.75,
+       11,
+       0.6,
+       13,
+       0.4,
+       15,
+       0.25,
+       17,
+       0.18
+      ],
+      "line-dasharray": [
+       5,
+       2
+      ],
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       1.2,
+       8,
+       1.4,
+       11,
+       1.3,
+       14,
+       1.2
+      ]
+     }
+    },
+    {
+     "id": "vec-aigua",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "filter": [
+      "==",
+      [
+       "geometry-type"
+      ],
+      "Polygon"
+     ],
+     "paint": {
+      "fill-color": "#1d3d55",
+      "fill-opacity": 0.95
+     }
+    },
+    {
+     "id": "vec-rius",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "filter": [
+      "==",
+      [
+       "geometry-type"
+      ],
+      "LineString"
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#3d7ca8",
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       7,
+       0.6,
+       11,
+       1.2,
+       14,
+       2.6,
+       17,
+       5
+      ]
+     }
+    },
+    {
+     "id": "vec-limits",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "boundaries",
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#c8b8d8",
+      "line-opacity": 0.5,
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       1.2,
+       10,
+       1.6,
+       14,
+       2.2
+      ],
+      "line-dasharray": [
+       3,
+       2
+      ]
+     }
+    },
+    {
+     "id": "vec-noms-aigua",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "minzoom": 11,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "geometry-type"
+       ],
+       "LineString"
+      ]
+     ],
+     "layout": {
+      "symbol-placement": "line",
+      "symbol-spacing": 260,
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": 11,
+      "text-max-angle": 35,
+      "text-keep-upright": true,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#3d7ca8",
+      "text-halo-color": "#141a20",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-noms-llacs",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "minzoom": 11,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "geometry-type"
+       ],
+       "Polygon"
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": 11,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#3d7ca8",
+      "text-halo-color": "#141a20",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-serralades-menors",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "mountain_range"
+      ],
+      [
+       "!",
+       [
+        "in",
+        [
+         "get",
+         "name"
+        ],
+        [
+         "literal",
+         [
+          "Pirineus",
+          "Serralada del Prepirineu",
+          "Serralada Transversal",
+          "Serralada Prelitoral",
+          "Serralada Litoral",
+          "Montserrat",
+          "Montsant",
+          "Sant Llorenç del Munt",
+          "Massís de les Gavarres",
+          "Massís del Montgrí",
+          "Serra de Llaberia",
+          "Serra de la Mussara",
+          "Serra d'Ensija",
+          "Montsec d'Alsamora",
+          "Monsec de Rúbies",
+          "Serra del Mont-sec",
+          "Serra de Mont-rebei"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       10.5,
+       13,
+       12
+      ],
+      "text-max-width": 9,
+      "text-letter-spacing": 0.05,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": 2
+     },
+     "paint": {
+      "text-color": "#cbb8a0",
+      "text-halo-color": "#141a20",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-noms-valls",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "valley"
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       10.5,
+       13,
+       12
+      ],
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": 3
+     },
+     "paint": {
+      "text-color": "#b9c4ae",
+      "text-halo-color": "#141a20",
+      "text-halo-width": 1.1
+     }
+    },
+    {
+     "id": "vec-serralades-mitjanes",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 10,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "mountain_range"
+      ],
+      [
+       "in",
+       [
+        "get",
+        "name"
+       ],
+       [
+        "literal",
+        [
+         "Montserrat",
+         "Montsant",
+         "Sant Llorenç del Munt",
+         "Massís de les Gavarres",
+         "Massís del Montgrí",
+         "Serra de Llaberia",
+         "Serra de la Mussara",
+         "Serra d'Ensija",
+         "Montsec d'Alsamora",
+         "Monsec de Rúbies",
+         "Serra del Mont-sec",
+         "Serra de Mont-rebei"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       10,
+       11,
+       11,
+       13,
+       13,
+       14
+      ],
+      "text-max-width": 9,
+      "text-letter-spacing": 0.08,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": 1
+     },
+     "paint": {
+      "text-color": "#cbb8a0",
+      "text-halo-color": "#141a20",
+      "text-halo-width": 1.3
+     }
+    },
+    {
+     "id": "vec-serralades-principals",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 8,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "mountain_range"
+      ],
+      [
+       "in",
+       [
+        "get",
+        "name"
+       ],
+       [
+        "literal",
+        [
+         "Pirineus",
+         "Serralada del Prepirineu",
+         "Serralada Transversal",
+         "Serralada Prelitoral",
+         "Serralada Litoral"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       8,
+       12,
+       10,
+       13.5,
+       11,
+       15
+      ],
+      "text-max-width": 10,
+      "text-letter-spacing": 0.14,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": 0
+     },
+     "paint": {
+      "text-color": "#cbbfa8",
+      "text-halo-color": "#141a20",
+      "text-halo-width": 1.4
+     }
+    },
+    {
+     "id": "vec-noms-protegits",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 8,
+     "maxzoom": 15,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "any",
+       [
+        "in",
+        [
+         "get",
+         "kind"
+        ],
+        [
+         "literal",
+         [
+          "nature_reserve",
+          "protected_area",
+          "national_park"
+         ]
+        ]
+       ],
+       [
+        "in",
+        [
+         "get",
+         "boundary"
+        ],
+        [
+         "literal",
+         [
+          "protected_area",
+          "national_park"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       8,
+       10.5,
+       10,
+       11.5,
+       12,
+       12.5,
+       14,
+       13
+      ],
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "coalesce",
+       [
+        "to-number",
+        [
+         "get",
+         "protect_class"
+        ],
+        9
+       ],
+       9
+      ]
+     },
+     "paint": {
+      "text-color": "#9fe8b8",
+      "text-opacity": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       8,
+       1,
+       12,
+       1,
+       13.5,
+       0.75,
+       15,
+       0.3
+      ],
+      "text-halo-color": "#141a20",
+      "text-halo-width": 1.6
+     }
+    },
+    {
+     "id": "vec-llocs",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "places",
+     "filter": [
+      "!",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "locality",
+         "isolated_dwelling"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         500000
+        ],
+        14,
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         90000
+        ],
+        12,
+        10
+       ],
+       8,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         500000
+        ],
+        17,
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         90000
+        ],
+        14.5,
+        12
+       ],
+       12,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         500000
+        ],
+        20,
+        16
+       ],
+       15,
+       20
+      ],
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "-",
+       0,
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ]
+      ]
+     },
+     "paint": {
+      "text-color": "#f2f0e6",
+      "text-halo-color": "#141a20",
+      "text-halo-width": 1.8
+     }
+    },
+    {
+     "id": "vec-llocs-menors",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "places",
+     "minzoom": 14,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "locality",
+        "isolated_dwelling"
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": 11,
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "-",
+       0,
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ]
+      ]
+     },
+     "paint": {
+      "text-color": "#f2f0e6",
+      "text-halo-color": "#141a20",
+      "text-halo-width": 1.5
+     }
+    }
+   ]
+  },
+  "camins": {
+   "clar": [
+    {
+     "id": "vec-fons",
+     "_pane": "tilePane",
+     "type": "background",
+     "source": "vec-cat",
+     "paint": {
+      "background-color": "#cfe0ea"
+     }
+    },
+    {
+     "id": "vec-terra-admin",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "land",
+     "paint": {
+      "fill-color": "#eef0df",
+      "fill-opacity": 0.95
+     }
+    },
+    {
+     "id": "vec-terra",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "filter": [
+      "!",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-color": [
+       "case",
+       [
+        "all",
+        [
+         "in",
+         [
+          "get",
+          "kind"
+         ],
+         [
+          "literal",
+          [
+           "wood",
+           "forest"
+          ]
+         ]
+        ],
+        [
+         "==",
+         [
+          "get",
+          "leaf_type"
+         ],
+         "needleleaved"
+        ]
+       ],
+       "#a9cc96",
+       [
+        "all",
+        [
+         "in",
+         [
+          "get",
+          "kind"
+         ],
+         [
+          "literal",
+          [
+           "wood",
+           "forest"
+          ]
+         ]
+        ],
+        [
+         "==",
+         [
+          "get",
+          "leaf_type"
+         ],
+         "broadleaved"
+        ]
+       ],
+       "#c2dfa8",
+       [
+        "all",
+        [
+         "in",
+         [
+          "get",
+          "kind"
+         ],
+         [
+          "literal",
+          [
+           "wood",
+           "forest"
+          ]
+         ]
+        ],
+        [
+         "==",
+         [
+          "get",
+          "leaf_type"
+         ],
+         "mixed"
+        ]
+       ],
+       "#b3d69d",
+       [
+        "match",
+        [
+         "get",
+         "kind"
+        ],
+        "wood",
+        "#b9d8a4",
+        "forest",
+        "#b9d8a4",
+        "scrub",
+        "#d7dfae",
+        "heath",
+        "#e0d7b8",
+        "grassland",
+        "#e0eabd",
+        "meadow",
+        "#e0eabd",
+        "grass",
+        "#e0eabd",
+        "park",
+        "#e0eabd",
+        "common",
+        "#e0eabd",
+        "garden",
+        "#e0eabd",
+        "pitch",
+        "#e0eabd",
+        "recreation_ground",
+        "#e0eabd",
+        "nature_reserve",
+        "#d7dfae",
+        "farmland",
+        "#eee0aa",
+        "orchard",
+        "#e2e7b4",
+        "vineyard",
+        "#e8d7b8",
+        "allotments",
+        "#eee0aa",
+        "cemetery",
+        "#d5e2c4",
+        "residential",
+        "#eee3d2",
+        "industrial",
+        "#eee3d2",
+        "commercial",
+        "#eee3d2",
+        "retail",
+        "#eee3d2",
+        "rock",
+        "#ded2bd",
+        "scree",
+        "#e6ddcb",
+        "fell",
+        "#e3dcc8",
+        "quarry",
+        "#ded2bd",
+        "beach",
+        "#f2e3b3",
+        "sand",
+        "#f2e3b3",
+        "wetland",
+        "#c4dfd8",
+        "glacier",
+        "#ffffff",
+        "#e9e6d5"
+       ]
+      ],
+      "fill-opacity": 0.94
+     }
+    },
+    {
+     "id": "vec-pat-conif",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "wood",
+         "forest"
+        ]
+       ]
+      ],
+      [
+       "==",
+       [
+        "get",
+        "leaf_type"
+       ],
+       "needleleaved"
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-conif-clar",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-planif",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "wood",
+         "forest"
+        ]
+       ]
+      ],
+      [
+       "==",
+       [
+        "get",
+        "leaf_type"
+       ],
+       "broadleaved"
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-planif-clar",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-mixt",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "wood",
+         "forest"
+        ]
+       ]
+      ],
+      [
+       "==",
+       [
+        "get",
+        "leaf_type"
+       ],
+       "mixed"
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-mixt-clar",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-bosc",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "wood",
+         "forest"
+        ]
+       ]
+      ],
+      [
+       "!",
+       [
+        "in",
+        [
+         "get",
+         "leaf_type"
+        ],
+        [
+         "literal",
+         [
+          "needleleaved",
+          "broadleaved",
+          "mixed"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-bosc-clar",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-matollar",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "scrub",
+        "heath"
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-matollar-clar",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-conreu",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "farmland",
+        "orchard",
+        "vineyard",
+        "allotments"
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-conreu-clar",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-prat",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "grassland",
+        "meadow"
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-prat-clar",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-roca",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "rock",
+        "scree",
+        "fell"
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-roca-clar",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-protegits",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 5,
+     "filter": [
+      "any",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "nature_reserve",
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ],
+      [
+       "in",
+       [
+        "get",
+        "boundary"
+       ],
+       [
+        "literal",
+        [
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-color": "#2f9e57",
+      "fill-opacity": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       0.27,
+       7,
+       0.25,
+       9,
+       0.21,
+       11,
+       0.16,
+       13,
+       0.08,
+       15,
+       0.04,
+       17,
+       0.02
+      ]
+     }
+    },
+    {
+     "id": "vec-protegits-vora",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 5,
+     "filter": [
+      "any",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "nature_reserve",
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ],
+      [
+       "in",
+       [
+        "get",
+        "boundary"
+       ],
+       [
+        "literal",
+        [
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "line-join": "round",
+      "line-cap": "round"
+     },
+     "paint": {
+      "line-color": "#1e7d3c",
+      "line-opacity": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       0.8,
+       9,
+       0.75,
+       11,
+       0.6,
+       13,
+       0.4,
+       15,
+       0.25,
+       17,
+       0.18
+      ],
+      "line-dasharray": [
+       5,
+       2
+      ],
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       1.2,
+       8,
+       1.4,
+       11,
+       1.3,
+       14,
+       1.2
+      ]
+     }
+    },
+    {
+     "id": "vec-aigua",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "filter": [
+      "==",
+      [
+       "geometry-type"
+      ],
+      "Polygon"
+     ],
+     "paint": {
+      "fill-color": "#9fc9e8",
+      "fill-opacity": 0.96
+     }
+    },
+    {
+     "id": "vec-rius",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "filter": [
+      "all",
+      [
+       "==",
+       [
+        "geometry-type"
+       ],
+       "LineString"
+      ],
+      [
+       "!=",
+       [
+        "get",
+        "kind"
+       ],
+       "coastline"
+      ]
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#4f8fc4",
+      "line-opacity": [
+       "match",
+       [
+        "get",
+        "kind"
+       ],
+       "ditch",
+       0.55,
+       "drain",
+       0.55,
+       0.95
+      ],
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       6,
+       0.6,
+       9,
+       0.9,
+       11,
+       1.3,
+       14,
+       2.8,
+       17,
+       5.5
+      ]
+     }
+    },
+    {
+     "id": "vec-costa",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "filter": [
+      "==",
+      [
+       "get",
+       "kind"
+      ],
+      "coastline"
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#4f8fc4",
+      "line-opacity": 0.9,
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       1,
+       9,
+       1.4,
+       14,
+       2.2
+      ]
+     }
+    },
+    {
+     "id": "vec-limits",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "boundaries",
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#7a5c96",
+      "line-opacity": [
+       "match",
+       [
+        "get",
+        "admin_level"
+       ],
+       2,
+       0.75,
+       4,
+       0.6,
+       0.38
+      ],
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       1.2,
+       10,
+       1.6,
+       14,
+       2.2
+      ],
+      "line-dasharray": [
+       3,
+       2
+      ]
+     }
+    },
+    {
+     "id": "vec-penya-segats",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 13,
+     "filter": [
+      "==",
+      [
+       "get",
+       "kind"
+      ],
+      "cliff"
+     ],
+     "layout": {
+      "line-cap": "round"
+     },
+     "paint": {
+      "line-color": "#8a7a5f",
+      "line-opacity": 0.75,
+      "line-width": 1.3,
+      "line-dasharray": [
+       1.5,
+       1.5
+      ]
+     }
+    },
+    {
+     "id": "vec-vies-casing",
+     "_pane": "vecTop",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "roads",
+     "minzoom": 5,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "motorway",
+        "trunk",
+        "primary",
+        "secondary"
+       ]
+      ]
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#b3a68d",
+      "line-opacity": 0.65,
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       1.3,
+       9,
+       2.4,
+       12,
+       4,
+       15,
+       8.5,
+       18,
+       17
+      ]
+     }
+    },
+    {
+     "id": "vec-vies",
+     "_pane": "vecTop",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "roads",
+     "minzoom": 5,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "motorway",
+        "trunk",
+        "primary",
+        "secondary"
+       ]
+      ]
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": [
+       "match",
+       [
+        "get",
+        "kind"
+       ],
+       "motorway",
+       "#e07b39",
+       "trunk",
+       "#e8b84b",
+       "primary",
+       "#e8b84b",
+       "secondary",
+       "#f2d492",
+       "#ffffff"
+      ],
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       0.8,
+       9,
+       1.5,
+       12,
+       2.7,
+       15,
+       6,
+       18,
+       13
+      ]
+     }
+    },
+    {
+     "id": "vec-vies-menors-casing",
+     "_pane": "vecTop",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "roads",
+     "minzoom": 9,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "tertiary",
+        "unclassified"
+       ]
+      ]
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#b3a68d",
+      "line-opacity": 0.55,
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       9,
+       1.4,
+       12,
+       2.6,
+       15,
+       6,
+       18,
+       12
+      ]
+     }
+    },
+    {
+     "id": "vec-vies-menors",
+     "_pane": "vecTop",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "roads",
+     "minzoom": 9,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "tertiary",
+        "unclassified"
+       ]
+      ]
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": [
+       "match",
+       [
+        "get",
+        "kind"
+       ],
+       "tertiary",
+       "#f7ecd2",
+       "#ffffff"
+      ],
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       9,
+       0.8,
+       12,
+       1.7,
+       15,
+       4.2,
+       18,
+       9
+      ]
+     }
+    },
+    {
+     "id": "vec-transport",
+     "_pane": "vecTop",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "transport",
+     "minzoom": 9,
+     "paint": {
+      "line-color": "#8a8f96",
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       9,
+       0.7,
+       14,
+       1.6
+      ],
+      "line-dasharray": [
+       4,
+       2
+      ]
+     }
+    },
+    {
+     "id": "vec-edificis",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "buildings",
+     "minzoom": 14,
+     "paint": {
+      "fill-color": "#ddd0ba",
+      "fill-opacity": 0.9,
+      "fill-outline-color": "#c4b49c"
+     }
+    },
+    {
+     "id": "vec-noms-terra",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 13,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "!",
+       [
+        "any",
+        [
+         "in",
+         [
+          "get",
+          "kind"
+         ],
+         [
+          "literal",
+          [
+           "nature_reserve",
+           "protected_area",
+           "national_park"
+          ]
+         ]
+        ],
+        [
+         "in",
+         [
+          "get",
+          "boundary"
+         ],
+         [
+          "literal",
+          [
+           "protected_area",
+           "national_park"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       13,
+       10,
+       15,
+       11.5
+      ],
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 3
+     },
+     "paint": {
+      "text-color": "#55604c",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.1
+     }
+    },
+    {
+     "id": "vec-noms-valls",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "valley"
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       10.5,
+       13,
+       12,
+       15,
+       13
+      ],
+      "text-max-width": 10,
+      "text-optional": true,
+      "text-padding": 3
+     },
+     "paint": {
+      "text-color": "#55604c",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.1
+     }
+    },
+    {
+     "id": "vec-noms-carena",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "ridge"
+      ]
+     ],
+     "layout": {
+      "symbol-placement": "line",
+      "symbol-spacing": 300,
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Italic"
+      ],
+      "text-size": 10.5,
+      "text-max-angle": 35,
+      "text-keep-upright": true,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#6b5a44",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.1
+     }
+    },
+    {
+     "id": "vec-noms-aigua",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "minzoom": 10,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "geometry-type"
+       ],
+       "LineString"
+      ]
+     ],
+     "layout": {
+      "symbol-placement": "line",
+      "symbol-spacing": 260,
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       10,
+       10,
+       13,
+       11,
+       15,
+       12
+      ],
+      "text-max-angle": 35,
+      "text-keep-upright": true,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#4f8fc4",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-noms-llacs",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "minzoom": 10,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "geometry-type"
+       ],
+       "Polygon"
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": 10.5,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#4f8fc4",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-llocs-menors",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "places",
+     "minzoom": 12,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "locality",
+        "isolated_dwelling",
+        "neighbourhood"
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": 10.5,
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#26302a",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-noms-vies",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "roads",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "motorway",
+         "trunk",
+         "primary",
+         "secondary",
+         "tertiary",
+         "unclassified"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "symbol-placement": "line",
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": 11,
+      "text-max-angle": 35,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "match",
+       [
+        "get",
+        "kind"
+       ],
+       "motorway",
+       0,
+       "trunk",
+       1,
+       "primary",
+       2,
+       "secondary",
+       3,
+       "tertiary",
+       4,
+       5
+      ]
+     },
+     "paint": {
+      "text-color": "#4a4238",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-noms-relleu-menors",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "mountain_range"
+      ],
+      [
+       "!",
+       [
+        "in",
+        [
+         "get",
+         "name"
+        ],
+        [
+         "literal",
+         [
+          "Pirineus",
+          "Serralada del Prepirineu",
+          "Serralada Transversal",
+          "Serralada Prelitoral",
+          "Serralada Litoral",
+          "Montserrat",
+          "Montsant",
+          "Sant Llorenç del Munt",
+          "Massís de les Gavarres",
+          "Massís del Montgrí",
+          "Serra de Llaberia",
+          "Serra de la Mussara",
+          "Serra d'Ensija",
+          "Montsec d'Alsamora",
+          "Monsec de Rúbies",
+          "Serra del Mont-sec",
+          "Serra de Mont-rebei"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       10.5,
+       13,
+       12
+      ],
+      "text-letter-spacing": 0.05,
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": 2
+     },
+     "paint": {
+      "text-color": "#6b5a44",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-llocs-pobles",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "places",
+     "minzoom": 9,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "village",
+        "hamlet",
+        "suburb",
+        "island"
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       9,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         3000
+        ],
+        11,
+        9.5
+       ],
+       12,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         3000
+        ],
+        13,
+        11
+       ],
+       15,
+       14.5
+      ],
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "-",
+       0,
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ]
+      ]
+     },
+     "paint": {
+      "text-color": "#26302a",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.3
+     }
+    },
+    {
+     "id": "vec-noms-relleu-mitjanes",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 10,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "mountain_range"
+      ],
+      [
+       "in",
+       [
+        "get",
+        "name"
+       ],
+       [
+        "literal",
+        [
+         "Montserrat",
+         "Montsant",
+         "Sant Llorenç del Munt",
+         "Massís de les Gavarres",
+         "Massís del Montgrí",
+         "Serra de Llaberia",
+         "Serra de la Mussara",
+         "Serra d'Ensija",
+         "Montsec d'Alsamora",
+         "Monsec de Rúbies",
+         "Serra del Mont-sec",
+         "Serra de Mont-rebei"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       10,
+       11,
+       11,
+       13,
+       13,
+       14
+      ],
+      "text-letter-spacing": 0.08,
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": 1
+     },
+     "paint": {
+      "text-color": "#6b5a44",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.3
+     }
+    },
+    {
+     "id": "vec-llocs-ciutats-petites",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "places",
+     "filter": [
+      "all",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "city",
+         "town"
+        ]
+       ]
+      ],
+      [
+       "<=",
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ],
+       90000
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       10,
+       8,
+       12,
+       12,
+       16,
+       15,
+       20
+      ],
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "-",
+       0,
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ]
+      ]
+     },
+     "paint": {
+      "text-color": "#26302a",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.4
+     }
+    },
+    {
+     "id": "vec-noms-protegits",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 8,
+     "maxzoom": 15,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "any",
+       [
+        "in",
+        [
+         "get",
+         "kind"
+        ],
+        [
+         "literal",
+         [
+          "nature_reserve",
+          "protected_area",
+          "national_park"
+         ]
+        ]
+       ],
+       [
+        "in",
+        [
+         "get",
+         "boundary"
+        ],
+        [
+         "literal",
+         [
+          "protected_area",
+          "national_park"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       8,
+       10.5,
+       10,
+       11.5,
+       12,
+       12.5,
+       14,
+       13
+      ],
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "coalesce",
+       [
+        "to-number",
+        [
+         "get",
+         "protect_class"
+        ],
+        9
+       ],
+       9
+      ]
+     },
+     "paint": {
+      "text-color": "#14632e",
+      "text-opacity": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       8,
+       1,
+       12,
+       1,
+       13.5,
+       0.75,
+       15,
+       0.3
+      ],
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.6
+     }
+    },
+    {
+     "id": "vec-llocs",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "places",
+     "filter": [
+      "all",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "city",
+         "town"
+        ]
+       ]
+      ],
+      [
+       ">",
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ],
+       90000
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         500000
+        ],
+        14,
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         90000
+        ],
+        12,
+        10
+       ],
+       8,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         500000
+        ],
+        17,
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         90000
+        ],
+        14.5,
+        12
+       ],
+       12,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         500000
+        ],
+        20,
+        16
+       ],
+       15,
+       20
+      ],
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "-",
+       0,
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ]
+      ]
+     },
+     "paint": {
+      "text-color": "#26302a",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.4
+     }
+    },
+    {
+     "id": "vec-noms-relleu",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 8,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "mountain_range"
+      ],
+      [
+       "in",
+       [
+        "get",
+        "name"
+       ],
+       [
+        "literal",
+        [
+         "Pirineus",
+         "Serralada del Prepirineu",
+         "Serralada Transversal",
+         "Serralada Prelitoral",
+         "Serralada Litoral"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       8,
+       12,
+       10,
+       13.5,
+       11,
+       15
+      ],
+      "text-letter-spacing": 0.14,
+      "text-max-width": 10,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": [
+       "match",
+       [
+        "get",
+        "name"
+       ],
+       "Pirineus",
+       0,
+       "Serralada del Prepirineu",
+       1,
+       "Serralada Transversal",
+       2,
+       "Serralada Prelitoral",
+       3,
+       "Serralada Litoral",
+       4,
+       5
+      ]
+     },
+     "paint": {
+      "text-color": "#6b5a44",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.4
+     }
+    },
+    {
+     "id": "vec-colls",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "poi",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "saddle"
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "case",
+       [
+        "has",
+        "ele"
+       ],
+       [
+        "concat",
+        [
+         "get",
+         "name"
+        ],
+        "\n",
+        [
+         "to-string",
+         [
+          "round",
+          [
+           "get",
+           "ele"
+          ]
+         ]
+        ],
+        " m"
+       ],
+       [
+        "get",
+        "name"
+       ]
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       10.5,
+       15,
+       12.5
+      ],
+      "text-offset": [
+       0,
+       0.9
+      ],
+      "text-anchor": "top",
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 3
+     },
+     "paint": {
+      "text-color": "#26302a",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.3
+     }
+    },
+    {
+     "id": "vec-cims-colls",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "poi",
+     "minzoom": 11,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "peak"
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "case",
+       [
+        "has",
+        "ele"
+       ],
+       [
+        "concat",
+        [
+         "get",
+         "name"
+        ],
+        "\n",
+        [
+         "to-string",
+         [
+          "round",
+          [
+           "get",
+           "ele"
+          ]
+         ]
+        ],
+        " m"
+       ],
+       [
+        "get",
+        "name"
+       ]
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       11,
+       11,
+       13,
+       12.5,
+       15,
+       14
+      ],
+      "text-offset": [
+       0,
+       0.9
+      ],
+      "text-anchor": "top",
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": [
+       "-",
+       0,
+       [
+        "coalesce",
+        [
+         "get",
+         "ele"
+        ],
+        0
+       ]
+      ]
+     },
+     "paint": {
+      "text-color": "#26302a",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.3
+     }
+    },
+    {
+     "id": "vec-aigua-sense",
+     "_pane": "vecNoms",
+     "type": "circle",
+     "source": "vec-cat",
+     "source-layer": "aigua_punts",
+     "minzoom": 13,
+     "filter": [
+      "all",
+      [
+       "!",
+       [
+        "any",
+        [
+         "==",
+         [
+          "get",
+          "intermittent"
+         ],
+         "no"
+        ],
+        [
+         "==",
+         [
+          "get",
+          "seasonal"
+         ],
+         "no"
+        ],
+        [
+         "in",
+         [
+          "get",
+          "kind"
+         ],
+         [
+          "literal",
+          [
+           "drinking_water",
+           "water_tap",
+           "water_point"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "!",
+       [
+        "any",
+        [
+         "==",
+         [
+          "get",
+          "intermittent"
+         ],
+         "yes"
+        ],
+        [
+         "in",
+         [
+          "get",
+          "seasonal"
+         ],
+         [
+          "literal",
+          [
+           "yes",
+           "spring",
+           "summer",
+           "autumn",
+           "winter"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "!",
+       [
+        "==",
+        [
+         "get",
+         "drinking_water"
+        ],
+        "no"
+       ]
+      ]
+     ],
+     "paint": {
+      "circle-radius": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       13,
+       2.6,
+       15,
+       3.6
+      ],
+      "circle-color": "#7fa8bd",
+      "circle-opacity": 0.9,
+      "circle-stroke-color": "#ffffff",
+      "circle-stroke-width": 1
+     }
+    },
+    {
+     "id": "vec-aigua-intermitent",
+     "_pane": "vecNoms",
+     "type": "circle",
+     "source": "vec-cat",
+     "source-layer": "aigua_punts",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "any",
+       [
+        "==",
+        [
+         "get",
+         "intermittent"
+        ],
+        "yes"
+       ],
+       [
+        "in",
+        [
+         "get",
+         "seasonal"
+        ],
+        [
+         "literal",
+         [
+          "yes",
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+         ]
+        ]
+       ]
+      ],
+      [
+       "!",
+       [
+        "any",
+        [
+         "==",
+         [
+          "get",
+          "intermittent"
+         ],
+         "no"
+        ],
+        [
+         "==",
+         [
+          "get",
+          "seasonal"
+         ],
+         "no"
+        ],
+        [
+         "in",
+         [
+          "get",
+          "kind"
+         ],
+         [
+          "literal",
+          [
+           "drinking_water",
+           "water_tap",
+           "water_point"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "!",
+       [
+        "==",
+        [
+         "get",
+         "drinking_water"
+        ],
+        "no"
+       ]
+      ]
+     ],
+     "paint": {
+      "circle-radius": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       3.4,
+       15,
+       5
+      ],
+      "circle-color": "#ffffff",
+      "circle-opacity": 0.35,
+      "circle-stroke-color": "#0b6fa4",
+      "circle-stroke-width": 1.8
+     }
+    },
+    {
+     "id": "vec-aigua-fiable",
+     "_pane": "vecNoms",
+     "type": "circle",
+     "source": "vec-cat",
+     "source-layer": "aigua_punts",
+     "minzoom": 13,
+     "filter": [
+      "all",
+      [
+       "any",
+       [
+        "==",
+        [
+         "get",
+         "intermittent"
+        ],
+        "no"
+       ],
+       [
+        "==",
+        [
+         "get",
+         "seasonal"
+        ],
+        "no"
+       ],
+       [
+        "in",
+        [
+         "get",
+         "kind"
+        ],
+        [
+         "literal",
+         [
+          "drinking_water",
+          "water_tap",
+          "water_point"
+         ]
+        ]
+       ]
+      ],
+      [
+       "!",
+       [
+        "==",
+        [
+         "get",
+         "drinking_water"
+        ],
+        "no"
+       ]
+      ]
+     ],
+     "paint": {
+      "circle-radius": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       3.6,
+       15,
+       5.4
+      ],
+      "circle-color": "#0b6fa4",
+      "circle-opacity": 0.95,
+      "circle-stroke-color": "#ffffff",
+      "circle-stroke-width": 1.4
+     }
+    },
+    {
+     "id": "vec-aigua-nopotable",
+     "_pane": "vecNoms",
+     "type": "circle",
+     "source": "vec-cat",
+     "source-layer": "aigua_punts",
+     "minzoom": 13,
+     "filter": [
+      "==",
+      [
+       "get",
+       "drinking_water"
+      ],
+      "no"
+     ],
+     "paint": {
+      "circle-radius": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       3.2,
+       15,
+       4.6
+      ],
+      "circle-color": "#8a8a8a",
+      "circle-opacity": 0.95,
+      "circle-stroke-color": "#555555",
+      "circle-stroke-width": 1.2
+     }
+    },
+    {
+     "id": "vec-aigua-noms",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "aigua_punts",
+     "minzoom": 14,
+     "filter": [
+      "has",
+      "name"
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Regular"
+      ],
+      "text-size": 10,
+      "text-offset": [
+       0,
+       0.8
+      ],
+      "text-anchor": "top",
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#0b6fa4",
+      "text-halo-color": "#f7f3e8",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-passos-casing",
+     "_pane": "vecNoms",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "passos_equipats",
+     "minzoom": 11,
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#ffffff",
+      "line-opacity": 0.9,
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       11,
+       3.2,
+       14,
+       5.2
+      ],
+      "line-dasharray": [
+       2,
+       1.2
+      ]
+     }
+    },
+    {
+     "id": "vec-passos",
+     "_pane": "vecNoms",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "passos_equipats",
+     "minzoom": 11,
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#d90429",
+      "line-opacity": 0.97,
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       11,
+       1.9,
+       14,
+       3.1
+      ],
+      "line-dasharray": [
+       2,
+       1.2
+      ]
+     }
+    },
+    {
+     "id": "vec-passos-nom",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "passos_equipats",
+     "minzoom": 13,
+     "layout": {
+      "symbol-placement": "line",
+      "text-field": [
+       "case",
+       [
+        "has",
+        "via_ferrata_scale"
+       ],
+       [
+        "concat",
+        "via ferrada ",
+        [
+         "get",
+         "via_ferrata_scale"
+        ]
+       ],
+       [
+        "==",
+        [
+         "get",
+         "kind"
+        ],
+        "via_ferrata"
+       ],
+       "via ferrada",
+       [
+        "==",
+        [
+         "get",
+         "ladder"
+        ],
+        "yes"
+       ],
+       "escala",
+       [
+        "==",
+        [
+         "get",
+         "safety_rope"
+        ],
+        "yes"
+       ],
+       "cadena",
+       "pas equipat"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": 10.5,
+      "text-offset": [
+       0,
+       -0.7
+      ],
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#b00321",
+      "text-halo-color": "#ffffff",
+      "text-halo-width": 1.3
+     }
+    }
+   ],
+   "fosc": [
+    {
+     "id": "vec-fons",
+     "_pane": "tilePane",
+     "type": "background",
+     "source": "vec-cat",
+     "paint": {
+      "background-color": "#0e1e28"
+     }
+    },
+    {
+     "id": "vec-terra-admin",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "land",
+     "paint": {
+      "fill-color": "#1c261e",
+      "fill-opacity": 0.95
+     }
+    },
+    {
+     "id": "vec-terra",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "filter": [
+      "!",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-color": [
+       "case",
+       [
+        "all",
+        [
+         "in",
+         [
+          "get",
+          "kind"
+         ],
+         [
+          "literal",
+          [
+           "wood",
+           "forest"
+          ]
+         ]
+        ],
+        [
+         "==",
+         [
+          "get",
+          "leaf_type"
+         ],
+         "needleleaved"
+        ]
+       ],
+       "#1c3524",
+       [
+        "all",
+        [
+         "in",
+         [
+          "get",
+          "kind"
+         ],
+         [
+          "literal",
+          [
+           "wood",
+           "forest"
+          ]
+         ]
+        ],
+        [
+         "==",
+         [
+          "get",
+          "leaf_type"
+         ],
+         "broadleaved"
+        ]
+       ],
+       "#243d28",
+       [
+        "all",
+        [
+         "in",
+         [
+          "get",
+          "kind"
+         ],
+         [
+          "literal",
+          [
+           "wood",
+           "forest"
+          ]
+         ]
+        ],
+        [
+         "==",
+         [
+          "get",
+          "leaf_type"
+         ],
+         "mixed"
+        ]
+       ],
+       "#203a26",
+       [
+        "match",
+        [
+         "get",
+         "kind"
+        ],
+        "wood",
+        "#223a28",
+        "forest",
+        "#223a28",
+        "scrub",
+        "#2c3a2a",
+        "heath",
+        "#38342a",
+        "grassland",
+        "#2e3d2c",
+        "meadow",
+        "#2e3d2c",
+        "grass",
+        "#2e3d2c",
+        "park",
+        "#2e3d2c",
+        "common",
+        "#2e3d2c",
+        "garden",
+        "#2e3d2c",
+        "pitch",
+        "#2e3d2c",
+        "recreation_ground",
+        "#2e3d2c",
+        "nature_reserve",
+        "#2c3a2a",
+        "farmland",
+        "#3a3a28",
+        "orchard",
+        "#333d2a",
+        "vineyard",
+        "#3a342c",
+        "allotments",
+        "#3a3a28",
+        "cemetery",
+        "#2c3830",
+        "residential",
+        "#2e333b",
+        "industrial",
+        "#2e333b",
+        "commercial",
+        "#2e333b",
+        "retail",
+        "#2e333b",
+        "rock",
+        "#3d4148",
+        "scree",
+        "#454a52",
+        "fell",
+        "#3a3f3a",
+        "quarry",
+        "#3d4148",
+        "beach",
+        "#4a4232",
+        "sand",
+        "#4a4232",
+        "wetland",
+        "#24404a",
+        "glacier",
+        "#b9c9d4",
+        "#222a24"
+       ]
+      ],
+      "fill-opacity": 0.94
+     }
+    },
+    {
+     "id": "vec-pat-conif",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "wood",
+         "forest"
+        ]
+       ]
+      ],
+      [
+       "==",
+       [
+        "get",
+        "leaf_type"
+       ],
+       "needleleaved"
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-conif-fosc",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-planif",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "wood",
+         "forest"
+        ]
+       ]
+      ],
+      [
+       "==",
+       [
+        "get",
+        "leaf_type"
+       ],
+       "broadleaved"
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-planif-fosc",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-mixt",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "wood",
+         "forest"
+        ]
+       ]
+      ],
+      [
+       "==",
+       [
+        "get",
+        "leaf_type"
+       ],
+       "mixed"
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-mixt-fosc",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-bosc",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "wood",
+         "forest"
+        ]
+       ]
+      ],
+      [
+       "!",
+       [
+        "in",
+        [
+         "get",
+         "leaf_type"
+        ],
+        [
+         "literal",
+         [
+          "needleleaved",
+          "broadleaved",
+          "mixed"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-bosc-fosc",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-matollar",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "scrub",
+        "heath"
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-matollar-fosc",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-conreu",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "farmland",
+        "orchard",
+        "vineyard",
+        "allotments"
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-conreu-fosc",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-prat",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "grassland",
+        "meadow"
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-prat-fosc",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-pat-roca",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 12,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "rock",
+        "scree",
+        "fell"
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-pattern": "vec-pat-roca-fosc",
+      "fill-opacity": 0.85
+     }
+    },
+    {
+     "id": "vec-protegits",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 5,
+     "filter": [
+      "any",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "nature_reserve",
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ],
+      [
+       "in",
+       [
+        "get",
+        "boundary"
+       ],
+       [
+        "literal",
+        [
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ]
+     ],
+     "paint": {
+      "fill-color": "#35a05f",
+      "fill-opacity": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       0.27,
+       7,
+       0.25,
+       9,
+       0.21,
+       11,
+       0.16,
+       13,
+       0.08,
+       15,
+       0.04,
+       17,
+       0.02
+      ]
+     }
+    },
+    {
+     "id": "vec-protegits-vora",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 5,
+     "filter": [
+      "any",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "nature_reserve",
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ],
+      [
+       "in",
+       [
+        "get",
+        "boundary"
+       ],
+       [
+        "literal",
+        [
+         "protected_area",
+         "national_park"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "line-join": "round",
+      "line-cap": "round"
+     },
+     "paint": {
+      "line-color": "#6fd695",
+      "line-opacity": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       0.8,
+       9,
+       0.75,
+       11,
+       0.6,
+       13,
+       0.4,
+       15,
+       0.25,
+       17,
+       0.18
+      ],
+      "line-dasharray": [
+       5,
+       2
+      ],
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       1.2,
+       8,
+       1.4,
+       11,
+       1.3,
+       14,
+       1.2
+      ]
+     }
+    },
+    {
+     "id": "vec-aigua",
+     "_pane": "tilePane",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "filter": [
+      "==",
+      [
+       "geometry-type"
+      ],
+      "Polygon"
+     ],
+     "paint": {
+      "fill-color": "#1e425f",
+      "fill-opacity": 0.96
+     }
+    },
+    {
+     "id": "vec-rius",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "filter": [
+      "all",
+      [
+       "==",
+       [
+        "geometry-type"
+       ],
+       "LineString"
+      ],
+      [
+       "!=",
+       [
+        "get",
+        "kind"
+       ],
+       "coastline"
+      ]
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#4d8fbc",
+      "line-opacity": [
+       "match",
+       [
+        "get",
+        "kind"
+       ],
+       "ditch",
+       0.55,
+       "drain",
+       0.55,
+       0.95
+      ],
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       6,
+       0.6,
+       9,
+       0.9,
+       11,
+       1.3,
+       14,
+       2.8,
+       17,
+       5.5
+      ]
+     }
+    },
+    {
+     "id": "vec-costa",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "filter": [
+      "==",
+      [
+       "get",
+       "kind"
+      ],
+      "coastline"
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#4d8fbc",
+      "line-opacity": 0.9,
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       1,
+       9,
+       1.4,
+       14,
+       2.2
+      ]
+     }
+    },
+    {
+     "id": "vec-limits",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "boundaries",
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#c8b8d8",
+      "line-opacity": [
+       "match",
+       [
+        "get",
+        "admin_level"
+       ],
+       2,
+       0.75,
+       4,
+       0.6,
+       0.38
+      ],
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       1.2,
+       10,
+       1.6,
+       14,
+       2.2
+      ],
+      "line-dasharray": [
+       3,
+       2
+      ]
+     }
+    },
+    {
+     "id": "vec-penya-segats",
+     "_pane": "tilePane",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 13,
+     "filter": [
+      "==",
+      [
+       "get",
+       "kind"
+      ],
+      "cliff"
+     ],
+     "layout": {
+      "line-cap": "round"
+     },
+     "paint": {
+      "line-color": "#9a8f7d",
+      "line-opacity": 0.75,
+      "line-width": 1.3,
+      "line-dasharray": [
+       1.5,
+       1.5
+      ]
+     }
+    },
+    {
+     "id": "vec-vies-casing",
+     "_pane": "vecTop",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "roads",
+     "minzoom": 5,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "motorway",
+        "trunk",
+        "primary",
+        "secondary"
+       ]
+      ]
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#101216",
+      "line-opacity": 0.65,
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       1.3,
+       9,
+       2.4,
+       12,
+       4,
+       15,
+       8.5,
+       18,
+       17
+      ]
+     }
+    },
+    {
+     "id": "vec-vies",
+     "_pane": "vecTop",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "roads",
+     "minzoom": 5,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "motorway",
+        "trunk",
+        "primary",
+        "secondary"
+       ]
+      ]
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": [
+       "match",
+       [
+        "get",
+        "kind"
+       ],
+       "motorway",
+       "#d98a4d",
+       "trunk",
+       "#c9a24d",
+       "primary",
+       "#c9a24d",
+       "secondary",
+       "#b8a86a",
+       "#a8b0ba"
+      ],
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       0.8,
+       9,
+       1.5,
+       12,
+       2.7,
+       15,
+       6,
+       18,
+       13
+      ]
+     }
+    },
+    {
+     "id": "vec-vies-menors-casing",
+     "_pane": "vecTop",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "roads",
+     "minzoom": 9,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "tertiary",
+        "unclassified"
+       ]
+      ]
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#101216",
+      "line-opacity": 0.55,
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       9,
+       1.4,
+       12,
+       2.6,
+       15,
+       6,
+       18,
+       12
+      ]
+     }
+    },
+    {
+     "id": "vec-vies-menors",
+     "_pane": "vecTop",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "roads",
+     "minzoom": 9,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "tertiary",
+        "unclassified"
+       ]
+      ]
+     ],
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": [
+       "match",
+       [
+        "get",
+        "kind"
+       ],
+       "tertiary",
+       "#8f979e",
+       "#a8b0ba"
+      ],
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       9,
+       0.8,
+       12,
+       1.7,
+       15,
+       4.2,
+       18,
+       9
+      ]
+     }
+    },
+    {
+     "id": "vec-transport",
+     "_pane": "vecTop",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "transport",
+     "minzoom": 9,
+     "paint": {
+      "line-color": "#7d8791",
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       9,
+       0.7,
+       14,
+       1.6
+      ],
+      "line-dasharray": [
+       4,
+       2
+      ]
+     }
+    },
+    {
+     "id": "vec-edificis",
+     "_pane": "vecTop",
+     "type": "fill",
+     "source": "vec-cat",
+     "source-layer": "buildings",
+     "minzoom": 14,
+     "paint": {
+      "fill-color": "#434a55",
+      "fill-opacity": 0.9,
+      "fill-outline-color": "#565e69"
+     }
+    },
+    {
+     "id": "vec-noms-terra",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 13,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "!",
+       [
+        "any",
+        [
+         "in",
+         [
+          "get",
+          "kind"
+         ],
+         [
+          "literal",
+          [
+           "nature_reserve",
+           "protected_area",
+           "national_park"
+          ]
+         ]
+        ],
+        [
+         "in",
+         [
+          "get",
+          "boundary"
+         ],
+         [
+          "literal",
+          [
+           "protected_area",
+           "national_park"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       13,
+       10,
+       15,
+       11.5
+      ],
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 3
+     },
+     "paint": {
+      "text-color": "#b9c4ae",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.1
+     }
+    },
+    {
+     "id": "vec-noms-valls",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "valley"
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       10.5,
+       13,
+       12,
+       15,
+       13
+      ],
+      "text-max-width": 10,
+      "text-optional": true,
+      "text-padding": 3
+     },
+     "paint": {
+      "text-color": "#b9c4ae",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.1
+     }
+    },
+    {
+     "id": "vec-noms-carena",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "ridge"
+      ]
+     ],
+     "layout": {
+      "symbol-placement": "line",
+      "symbol-spacing": 300,
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Italic"
+      ],
+      "text-size": 10.5,
+      "text-max-angle": 35,
+      "text-keep-upright": true,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#cbbfa8",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.1
+     }
+    },
+    {
+     "id": "vec-noms-aigua",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "minzoom": 10,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "geometry-type"
+       ],
+       "LineString"
+      ]
+     ],
+     "layout": {
+      "symbol-placement": "line",
+      "symbol-spacing": 260,
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       10,
+       10,
+       13,
+       11,
+       15,
+       12
+      ],
+      "text-max-angle": 35,
+      "text-keep-upright": true,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#4d8fbc",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-noms-llacs",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "water",
+     "minzoom": 10,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "geometry-type"
+       ],
+       "Polygon"
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": 10.5,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#4d8fbc",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-llocs-menors",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "places",
+     "minzoom": 12,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "locality",
+        "isolated_dwelling",
+        "neighbourhood"
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": 10.5,
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#f2f0e6",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-noms-vies",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "roads",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "motorway",
+         "trunk",
+         "primary",
+         "secondary",
+         "tertiary",
+         "unclassified"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "symbol-placement": "line",
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": 11,
+      "text-max-angle": 35,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "match",
+       [
+        "get",
+        "kind"
+       ],
+       "motorway",
+       0,
+       "trunk",
+       1,
+       "primary",
+       2,
+       "secondary",
+       3,
+       "tertiary",
+       4,
+       5
+      ]
+     },
+     "paint": {
+      "text-color": "#cfd6dd",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-noms-relleu-menors",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "mountain_range"
+      ],
+      [
+       "!",
+       [
+        "in",
+        [
+         "get",
+         "name"
+        ],
+        [
+         "literal",
+         [
+          "Pirineus",
+          "Serralada del Prepirineu",
+          "Serralada Transversal",
+          "Serralada Prelitoral",
+          "Serralada Litoral",
+          "Montserrat",
+          "Montsant",
+          "Sant Llorenç del Munt",
+          "Massís de les Gavarres",
+          "Massís del Montgrí",
+          "Serra de Llaberia",
+          "Serra de la Mussara",
+          "Serra d'Ensija",
+          "Montsec d'Alsamora",
+          "Monsec de Rúbies",
+          "Serra del Mont-sec",
+          "Serra de Mont-rebei"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       10.5,
+       13,
+       12
+      ],
+      "text-letter-spacing": 0.05,
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": 2
+     },
+     "paint": {
+      "text-color": "#cbbfa8",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-llocs-pobles",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "places",
+     "minzoom": 9,
+     "filter": [
+      "in",
+      [
+       "get",
+       "kind"
+      ],
+      [
+       "literal",
+       [
+        "village",
+        "hamlet",
+        "suburb",
+        "island"
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       9,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         3000
+        ],
+        11,
+        9.5
+       ],
+       12,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         3000
+        ],
+        13,
+        11
+       ],
+       15,
+       14.5
+      ],
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "-",
+       0,
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ]
+      ]
+     },
+     "paint": {
+      "text-color": "#f2f0e6",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.3
+     }
+    },
+    {
+     "id": "vec-noms-relleu-mitjanes",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 10,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "mountain_range"
+      ],
+      [
+       "in",
+       [
+        "get",
+        "name"
+       ],
+       [
+        "literal",
+        [
+         "Montserrat",
+         "Montsant",
+         "Sant Llorenç del Munt",
+         "Massís de les Gavarres",
+         "Massís del Montgrí",
+         "Serra de Llaberia",
+         "Serra de la Mussara",
+         "Serra d'Ensija",
+         "Montsec d'Alsamora",
+         "Monsec de Rúbies",
+         "Serra del Mont-sec",
+         "Serra de Mont-rebei"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       10,
+       11,
+       11,
+       13,
+       13,
+       14
+      ],
+      "text-letter-spacing": 0.08,
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": 1
+     },
+     "paint": {
+      "text-color": "#cbbfa8",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.3
+     }
+    },
+    {
+     "id": "vec-llocs-ciutats-petites",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "places",
+     "filter": [
+      "all",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "city",
+         "town"
+        ]
+       ]
+      ],
+      [
+       "<=",
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ],
+       90000
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       10,
+       8,
+       12,
+       12,
+       16,
+       15,
+       20
+      ],
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "-",
+       0,
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ]
+      ]
+     },
+     "paint": {
+      "text-color": "#f2f0e6",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.4
+     }
+    },
+    {
+     "id": "vec-noms-protegits",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "landcover",
+     "minzoom": 8,
+     "maxzoom": 15,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "any",
+       [
+        "in",
+        [
+         "get",
+         "kind"
+        ],
+        [
+         "literal",
+         [
+          "nature_reserve",
+          "protected_area",
+          "national_park"
+         ]
+        ]
+       ],
+       [
+        "in",
+        [
+         "get",
+         "boundary"
+        ],
+        [
+         "literal",
+         [
+          "protected_area",
+          "national_park"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       8,
+       10.5,
+       10,
+       11.5,
+       12,
+       12.5,
+       14,
+       13
+      ],
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "coalesce",
+       [
+        "to-number",
+        [
+         "get",
+         "protect_class"
+        ],
+        9
+       ],
+       9
+      ]
+     },
+     "paint": {
+      "text-color": "#9fe8b8",
+      "text-opacity": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       8,
+       1,
+       12,
+       1,
+       13.5,
+       0.75,
+       15,
+       0.3
+      ],
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.6
+     }
+    },
+    {
+     "id": "vec-llocs",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "places",
+     "filter": [
+      "all",
+      [
+       "in",
+       [
+        "get",
+        "kind"
+       ],
+       [
+        "literal",
+        [
+         "city",
+         "town"
+        ]
+       ]
+      ],
+      [
+       ">",
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ],
+       90000
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       5,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         500000
+        ],
+        14,
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         90000
+        ],
+        12,
+        10
+       ],
+       8,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         500000
+        ],
+        17,
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         90000
+        ],
+        14.5,
+        12
+       ],
+       12,
+       [
+        "case",
+        [
+         ">",
+         [
+          "coalesce",
+          [
+           "get",
+           "population"
+          ],
+          0
+         ],
+         500000
+        ],
+        20,
+        16
+       ],
+       15,
+       20
+      ],
+      "text-max-width": 8,
+      "text-optional": true,
+      "text-padding": 2,
+      "symbol-sort-key": [
+       "-",
+       0,
+       [
+        "coalesce",
+        [
+         "get",
+         "population"
+        ],
+        0
+       ]
+      ]
+     },
+     "paint": {
+      "text-color": "#f2f0e6",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.4
+     }
+    },
+    {
+     "id": "vec-noms-relleu",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "relief",
+     "minzoom": 8,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "mountain_range"
+      ],
+      [
+       "in",
+       [
+        "get",
+        "name"
+       ],
+       [
+        "literal",
+        [
+         "Pirineus",
+         "Serralada del Prepirineu",
+         "Serralada Transversal",
+         "Serralada Prelitoral",
+         "Serralada Litoral"
+        ]
+       ]
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Bold Italic"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       8,
+       12,
+       10,
+       13.5,
+       11,
+       15
+      ],
+      "text-letter-spacing": 0.14,
+      "text-max-width": 10,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": [
+       "match",
+       [
+        "get",
+        "name"
+       ],
+       "Pirineus",
+       0,
+       "Serralada del Prepirineu",
+       1,
+       "Serralada Transversal",
+       2,
+       "Serralada Prelitoral",
+       3,
+       "Serralada Litoral",
+       4,
+       5
+      ]
+     },
+     "paint": {
+      "text-color": "#cbbfa8",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.4
+     }
+    },
+    {
+     "id": "vec-colls",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "poi",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "saddle"
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "case",
+       [
+        "has",
+        "ele"
+       ],
+       [
+        "concat",
+        [
+         "get",
+         "name"
+        ],
+        "\n",
+        [
+         "to-string",
+         [
+          "round",
+          [
+           "get",
+           "ele"
+          ]
+         ]
+        ],
+        " m"
+       ],
+       [
+        "get",
+        "name"
+       ]
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       10.5,
+       15,
+       12.5
+      ],
+      "text-offset": [
+       0,
+       0.9
+      ],
+      "text-anchor": "top",
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 3
+     },
+     "paint": {
+      "text-color": "#f2f0e6",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.3
+     }
+    },
+    {
+     "id": "vec-cims-colls",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "poi",
+     "minzoom": 11,
+     "filter": [
+      "all",
+      [
+       "has",
+       "name"
+      ],
+      [
+       "==",
+       [
+        "get",
+        "kind"
+       ],
+       "peak"
+      ]
+     ],
+     "layout": {
+      "text-field": [
+       "case",
+       [
+        "has",
+        "ele"
+       ],
+       [
+        "concat",
+        [
+         "get",
+         "name"
+        ],
+        "\n",
+        [
+         "to-string",
+         [
+          "round",
+          [
+           "get",
+           "ele"
+          ]
+         ]
+        ],
+        " m"
+       ],
+       [
+        "get",
+        "name"
+       ]
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       11,
+       11,
+       13,
+       12.5,
+       15,
+       14
+      ],
+      "text-offset": [
+       0,
+       0.9
+      ],
+      "text-anchor": "top",
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 3,
+      "symbol-sort-key": [
+       "-",
+       0,
+       [
+        "coalesce",
+        [
+         "get",
+         "ele"
+        ],
+        0
+       ]
+      ]
+     },
+     "paint": {
+      "text-color": "#f2f0e6",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.3
+     }
+    },
+    {
+     "id": "vec-aigua-sense",
+     "_pane": "vecNoms",
+     "type": "circle",
+     "source": "vec-cat",
+     "source-layer": "aigua_punts",
+     "minzoom": 13,
+     "filter": [
+      "all",
+      [
+       "!",
+       [
+        "any",
+        [
+         "==",
+         [
+          "get",
+          "intermittent"
+         ],
+         "no"
+        ],
+        [
+         "==",
+         [
+          "get",
+          "seasonal"
+         ],
+         "no"
+        ],
+        [
+         "in",
+         [
+          "get",
+          "kind"
+         ],
+         [
+          "literal",
+          [
+           "drinking_water",
+           "water_tap",
+           "water_point"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "!",
+       [
+        "any",
+        [
+         "==",
+         [
+          "get",
+          "intermittent"
+         ],
+         "yes"
+        ],
+        [
+         "in",
+         [
+          "get",
+          "seasonal"
+         ],
+         [
+          "literal",
+          [
+           "yes",
+           "spring",
+           "summer",
+           "autumn",
+           "winter"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "!",
+       [
+        "==",
+        [
+         "get",
+         "drinking_water"
+        ],
+        "no"
+       ]
+      ]
+     ],
+     "paint": {
+      "circle-radius": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       13,
+       2.6,
+       15,
+       3.6
+      ],
+      "circle-color": "#7fa8bd",
+      "circle-opacity": 0.9,
+      "circle-stroke-color": "#ffffff",
+      "circle-stroke-width": 1
+     }
+    },
+    {
+     "id": "vec-aigua-intermitent",
+     "_pane": "vecNoms",
+     "type": "circle",
+     "source": "vec-cat",
+     "source-layer": "aigua_punts",
+     "minzoom": 12,
+     "filter": [
+      "all",
+      [
+       "any",
+       [
+        "==",
+        [
+         "get",
+         "intermittent"
+        ],
+        "yes"
+       ],
+       [
+        "in",
+        [
+         "get",
+         "seasonal"
+        ],
+        [
+         "literal",
+         [
+          "yes",
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+         ]
+        ]
+       ]
+      ],
+      [
+       "!",
+       [
+        "any",
+        [
+         "==",
+         [
+          "get",
+          "intermittent"
+         ],
+         "no"
+        ],
+        [
+         "==",
+         [
+          "get",
+          "seasonal"
+         ],
+         "no"
+        ],
+        [
+         "in",
+         [
+          "get",
+          "kind"
+         ],
+         [
+          "literal",
+          [
+           "drinking_water",
+           "water_tap",
+           "water_point"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "!",
+       [
+        "==",
+        [
+         "get",
+         "drinking_water"
+        ],
+        "no"
+       ]
+      ]
+     ],
+     "paint": {
+      "circle-radius": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       3.4,
+       15,
+       5
+      ],
+      "circle-color": "#ffffff",
+      "circle-opacity": 0.35,
+      "circle-stroke-color": "#4db8e8",
+      "circle-stroke-width": 1.8
+     }
+    },
+    {
+     "id": "vec-aigua-fiable",
+     "_pane": "vecNoms",
+     "type": "circle",
+     "source": "vec-cat",
+     "source-layer": "aigua_punts",
+     "minzoom": 13,
+     "filter": [
+      "all",
+      [
+       "any",
+       [
+        "==",
+        [
+         "get",
+         "intermittent"
+        ],
+        "no"
+       ],
+       [
+        "==",
+        [
+         "get",
+         "seasonal"
+        ],
+        "no"
+       ],
+       [
+        "in",
+        [
+         "get",
+         "kind"
+        ],
+        [
+         "literal",
+         [
+          "drinking_water",
+          "water_tap",
+          "water_point"
+         ]
+        ]
+       ]
+      ],
+      [
+       "!",
+       [
+        "==",
+        [
+         "get",
+         "drinking_water"
+        ],
+        "no"
+       ]
+      ]
+     ],
+     "paint": {
+      "circle-radius": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       3.6,
+       15,
+       5.4
+      ],
+      "circle-color": "#4db8e8",
+      "circle-opacity": 0.95,
+      "circle-stroke-color": "#ffffff",
+      "circle-stroke-width": 1.4
+     }
+    },
+    {
+     "id": "vec-aigua-nopotable",
+     "_pane": "vecNoms",
+     "type": "circle",
+     "source": "vec-cat",
+     "source-layer": "aigua_punts",
+     "minzoom": 13,
+     "filter": [
+      "==",
+      [
+       "get",
+       "drinking_water"
+      ],
+      "no"
+     ],
+     "paint": {
+      "circle-radius": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       12,
+       3.2,
+       15,
+       4.6
+      ],
+      "circle-color": "#8a8a8a",
+      "circle-opacity": 0.95,
+      "circle-stroke-color": "#555555",
+      "circle-stroke-width": 1.2
+     }
+    },
+    {
+     "id": "vec-aigua-noms",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "aigua_punts",
+     "minzoom": 14,
+     "filter": [
+      "has",
+      "name"
+     ],
+     "layout": {
+      "text-field": [
+       "get",
+       "name"
+      ],
+      "text-font": [
+       "Noto Sans Regular"
+      ],
+      "text-size": 10,
+      "text-offset": [
+       0,
+       0.8
+      ],
+      "text-anchor": "top",
+      "text-max-width": 9,
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#4db8e8",
+      "text-halo-color": "#17202a",
+      "text-halo-width": 1.2
+     }
+    },
+    {
+     "id": "vec-passos-casing",
+     "_pane": "vecNoms",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "passos_equipats",
+     "minzoom": 11,
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#ffffff",
+      "line-opacity": 0.9,
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       11,
+       3.2,
+       14,
+       5.2
+      ],
+      "line-dasharray": [
+       2,
+       1.2
+      ]
+     }
+    },
+    {
+     "id": "vec-passos",
+     "_pane": "vecNoms",
+     "type": "line",
+     "source": "vec-cat",
+     "source-layer": "passos_equipats",
+     "minzoom": 11,
+     "layout": {
+      "line-cap": "round",
+      "line-join": "round"
+     },
+     "paint": {
+      "line-color": "#d90429",
+      "line-opacity": 0.97,
+      "line-width": [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "zoom"
+       ],
+       11,
+       1.9,
+       14,
+       3.1
+      ],
+      "line-dasharray": [
+       2,
+       1.2
+      ]
+     }
+    },
+    {
+     "id": "vec-passos-nom",
+     "_pane": "vecNoms",
+     "type": "symbol",
+     "source": "vec-cat",
+     "source-layer": "passos_equipats",
+     "minzoom": 13,
+     "layout": {
+      "symbol-placement": "line",
+      "text-field": [
+       "case",
+       [
+        "has",
+        "via_ferrata_scale"
+       ],
+       [
+        "concat",
+        "via ferrada ",
+        [
+         "get",
+         "via_ferrata_scale"
+        ]
+       ],
+       [
+        "==",
+        [
+         "get",
+         "kind"
+        ],
+        "via_ferrata"
+       ],
+       "via ferrada",
+       [
+        "==",
+        [
+         "get",
+         "ladder"
+        ],
+        "yes"
+       ],
+       "escala",
+       [
+        "==",
+        [
+         "get",
+         "safety_rope"
+        ],
+        "yes"
+       ],
+       "cadena",
+       "pas equipat"
+      ],
+      "text-font": [
+       "Noto Sans Bold"
+      ],
+      "text-size": 10.5,
+      "text-offset": [
+       0,
+       -0.7
+      ],
+      "text-optional": true,
+      "text-padding": 2
+     },
+     "paint": {
+      "text-color": "#b00321",
+      "text-halo-color": "#ffffff",
+      "text-halo-width": 1.3
+     }
+    }
+   ]
+  }
+ }
+}
