@@ -1,271 +1,293 @@
 {
-  "version": "2026.12.31-dades2",
-  "dataDate": "2026-12-31",
-  "paquets": [
+ "version": "2027.01.01-dades3",
+ "dataDate": "2027-01-01",
+ "paquets": [
+  {
+   "id": "vials-carreteres",
+   "version": "2026.12.31-dades1",
+   "dataDate": "2026-12-31",
+   "format": "bin-trossos",
+   "file": "vials-carreteres.bin",
+   "size": 2378867,
+   "sha256": "7fa4ce0704bd68b3520af38155fc9ff203ed2d8e2f1085d1ed5ab9683a325a17",
+   "trossos": [
     {
-      "id": "vials-carreteres",
-      "version": "2026.12.31-dades1",
-      "dataDate": "2026-12-31",
-      "format": "bin-trossos",
-      "file": "vials-carreteres.bin",
-      "size": 2378867,
-      "sha256": "7fa4ce0704bd68b3520af38155fc9ff203ed2d8e2f1085d1ed5ab9683a325a17",
-      "trossos": [
-        {
-          "name": "vials-carreteres.bin.00",
-          "size": 2378867,
-          "sha256": "7fa4ce0704bd68b3520af38155fc9ff203ed2d8e2f1085d1ed5ab9683a325a17"
-        }
-      ],
-      "idx": {
-        "name": "idx-roads.json",
-        "size": 16433,
-        "sha256": "ce609dcbb95aa72b817cea227943d227c55a5feb63fc295536dca7d834a6947d",
-        "z": 12,
-        "rajoles": 676
-      },
-      "font": "paquets/vials-carreteres.bin + idx-roads.json (2026-12-31)"
-    },
-    {
-      "id": "vials-5000",
-      "version": "2026.12.31-dades1",
-      "dataDate": "2026-12-31",
-      "format": "bin-trossos",
-      "file": "vials-5000.bin",
-      "size": 17807185,
-      "sha256": "82eb94ea6f2f1fcbb54f5161453359e5d8a025e43ab56e68c7e0bcf62630f57e",
-      "trossos": [
-        {
-          "name": "vials-5000.bin.00",
-          "size": 8388608,
-          "sha256": "c62ed7990489020b3b5e995f7b743465eec5ae2fd14ad3d85044d28288a07c1b"
-        },
-        {
-          "name": "vials-5000.bin.01",
-          "size": 8388608,
-          "sha256": "3cac1277aef7eaeb1907933020b5ca4dc8b4883c6788f79d0f6315baedab4245"
-        },
-        {
-          "name": "vials-5000.bin.02",
-          "size": 1029969,
-          "sha256": "9bfed5ed377e16ef3c7f5478a5b5a7bd258a93cdd512e4035635994a01b1f842"
-        }
-      ],
-      "idx": {
-        "name": "idx-5000.json",
-        "size": 18622,
-        "sha256": "09dac32004bac5e6dc698bfa640240b3dbc5c38c5108278cd16402ed5fff0092",
-        "z": 12,
-        "rajoles": 715
-      },
-      "font": "paquets/vials-5000.bin + idx-5000.json (2026-12-31)"
-    },
-    {
-      "id": "vials-contextmaps",
-      "version": "2026.12.31-dades1",
-      "dataDate": "2026-12-31",
-      "format": "bin-trossos",
-      "file": "vials-contextmaps.bin",
-      "size": 14567271,
-      "sha256": "2c0143133b535b32381daca55610961b3c8eaa463b1b40671df9dd2ebab2e0d5",
-      "trossos": [
-        {
-          "name": "vials-contextmaps.bin.00",
-          "size": 8388608,
-          "sha256": "2bf7409ccaa1444d324e600844927a304f04bea7292d6ad7b384ff1f7f94f1d6"
-        },
-        {
-          "name": "vials-contextmaps.bin.01",
-          "size": 6178663,
-          "sha256": "9b543a6d3d74b8d97be529aab7d041f9f0f49e1e77cfd8697a0ecd689ea7e83c"
-        }
-      ],
-      "idx": {
-        "name": "idx-cm.json",
-        "size": 18489,
-        "sha256": "a73d45892677cd8aa6664ecd98ae2299f989f6164943da86f78958351a89d909",
-        "z": 12,
-        "rajoles": 715
-      },
-      "font": "paquets/vials-contextmaps.bin + idx-cm.json (2026-12-31)"
-    },
-    {
-      "id": "vials-osm",
-      "version": "2026.12.31-dades1",
-      "dataDate": "2026-12-31",
-      "format": "bin-trossos",
-      "file": "vials-osm.bin",
-      "size": 10862273,
-      "sha256": "4479ed21a6f7e8b7667353d978f4a20ae27a305648a0d4deb2990faf1b31a0d7",
-      "trossos": [
-        {
-          "name": "vials-osm.bin.00",
-          "size": 8388608,
-          "sha256": "df4fa80ef40f3b4cb14db32f070bed015049de6a9c0aaffd6e6f40fb94b492b3"
-        },
-        {
-          "name": "vials-osm.bin.01",
-          "size": 2473665,
-          "sha256": "7ff1f3f34d29346f4c72c2a24b94339d9dd38869975c734b655a4dcd9d563fa4"
-        }
-      ],
-      "idx": {
-        "name": "idx-osm.json",
-        "size": 18198,
-        "sha256": "b4ff88429a6d1e131834b5c4276245167295a1855d0b29f21dba98b017f089f2",
-        "z": 12,
-        "rajoles": 711
-      },
-      "font": "paquets/vials-osm.bin + idx-osm.json (2026-12-31)"
-    },
-    {
-      "id": "senders",
-      "version": "2026.12.31-dades1",
-      "dataDate": "2026-12-31",
-      "format": "json-embolcall",
-      "size": 945940,
-      "sha256": "e42bc98da418955280d8592e49fefebc9a8f1f51f1b579724376729154c215b8",
-      "trossos": [
-        {
-          "name": "senders.json",
-          "size": 945940,
-          "sha256": "e42bc98da418955280d8592e49fefebc9a8f1f51f1b579724376729154c215b8"
-        }
-      ],
-      "font": "Camins_v77.html script camSenders69 (dades OSM GR/PR/SL de la v69, extretes 2026-12-31; data original OSM no consta a l'HTML)"
-    },
-    {
-      "id": "cims",
-      "version": "2026.12.31-dades1",
-      "dataDate": "2026-12-31",
-      "format": "json-embolcall",
-      "size": 852566,
-      "sha256": "03a9597a79ea09c10cf433ead3fc7eae52e88d42cef8301f4bd5175af857bba7",
-      "trossos": [
-        {
-          "name": "cims.json",
-          "size": 852566,
-          "sha256": "03a9597a79ea09c10cf433ead3fc7eae52e88d42cef8301f4bd5175af857bba7"
-        }
-      ],
-      "font": "OSM 2026-12-31 amb franja de fora de Catalunya (Canigó inclòs), llista [nom,altitud,lat,lng,tipus]"
-    },
-    {
-      "id": "relleu-fi",
-      "version": "2026.12.31-dades2",
-      "dataDate": "2026-12-31",
-      "format": "bin-trossos",
-      "file": "relleu-fi.bin",
-      "size": 28110343,
-      "sha256": "0e3108bdff7ff9757b4c41b756ef3071e236f74c751b52c94b458ba99f1fbe06",
-      "trossos": [
-        {
-          "name": "relleu-fi.bin.00",
-          "size": 8388608,
-          "sha256": "3aba831c4583436e04f35681a958054e2afb521cc297d104f27305116fe92b37"
-        },
-        {
-          "name": "relleu-fi.bin.01",
-          "size": 8388608,
-          "sha256": "ac4264e78a71c0504fd795407486cf61f97cdf8175e20af88786980b1710d3bc"
-        },
-        {
-          "name": "relleu-fi.bin.02",
-          "size": 8388608,
-          "sha256": "1fa1cb9dd4fcad9a004db04dcb9182b5fe3d9efd924f6458f3a329a331a9ab45"
-        },
-        {
-          "name": "relleu-fi.bin.03",
-          "size": 2944519,
-          "sha256": "d27ee2ad42f295f6815246280508ee1776ad472ddd77f430b75eb866366cfb7f"
-        }
-      ],
-      "font": "Rajoles de pendent/altitud 25 m extretes de Camins v78 (#slo25)"
-    },
-    {
-      "id": "toponims",
-      "version": "2026.12.31-dades2",
-      "dataDate": "2026-12-31",
-      "format": "bin-trossos",
-      "file": "toponims.bin",
-      "size": 4346688,
-      "sha256": "24d044c052c6f55c64e04cfc4c3e5218af44f11f6415a03a398a4205451833bd",
-      "trossos": [
-        {
-          "name": "toponims.bin.00",
-          "size": 4346688,
-          "sha256": "24d044c052c6f55c64e04cfc4c3e5218af44f11f6415a03a398a4205451833bd"
-        }
-      ],
-      "font": "Topònims extrets de Camins v78 (#v992topo, deflate)"
-    },
-    {
-      "id": "punts-interes",
-      "version": "2026.12.31-dades2",
-      "dataDate": "2026-12-31",
-      "format": "bin-trossos",
-      "file": "punts-interes.bin",
-      "size": 1839074,
-      "sha256": "4e642324f1811553f3682a376516cca6c2f3f5a14537a89d664a0414a02f80d0",
-      "trossos": [
-        {
-          "name": "punts-interes.bin.00",
-          "size": 1839074,
-          "sha256": "4e642324f1811553f3682a376516cca6c2f3f5a14537a89d664a0414a02f80d0"
-        }
-      ],
-      "font": "OpenStreetMap contributors (ODbL), Geofabrik cataluna-261218, punts d'interès v2 (extret de Camins v78 #v970poi, deflate)"
-    },
-    {
-      "id": "fotos",
-      "version": "2026.12.31-dades2",
-      "dataDate": "2026-12-31",
-      "format": "bin-trossos",
-      "file": "fotos.bin",
-      "size": 235786,
-      "sha256": "97b24af640ef168f8a5d04bcfcac1910c3f329bcc0f3c707dcaab77b1e8cbd08",
-      "trossos": [
-        {
-          "name": "fotos.bin.00",
-          "size": 235786,
-          "sha256": "97b24af640ef168f8a5d04bcfcac1910c3f329bcc0f3c707dcaab77b1e8cbd08"
-        }
-      ],
-      "font": "OpenStreetMap contributors (ODbL), Geofabrik cataluna-261218, referències de foto Wikimedia/Wikidata (extret de Camins v78 #v1046foto, deflate)"
-    },
-    {
-      "id": "cobertura",
-      "version": "2026.12.31-dades2",
-      "dataDate": "2026-12-31",
-      "format": "bin-trossos",
-      "file": "cobertura.bin",
-      "size": 274487,
-      "sha256": "0d1035bcd398895556f1886a49259cd3bac3dd39142775b0841c7e011df090e6",
-      "trossos": [
-        {
-          "name": "cobertura.bin.00",
-          "size": 274487,
-          "sha256": "0d1035bcd398895556f1886a49259cd3bac3dd39142775b0841c7e011df090e6"
-        }
-      ],
-      "font": "CTTI Generalitat de Catalunya, Cobertura mòbil 112 (dades obertes 4tqz-ha5q, 2022), agregat a la malla de l'app (extret de Camins v78 #v1010cob-data, zlib 2 bits)"
-    },
-    {
-      "id": "cobertura-operadors",
-      "version": "2026.12.31-dades2",
-      "dataDate": "2026-12-31",
-      "format": "bin-trossos",
-      "file": "cobertura-operadors.bin",
-      "size": 503085,
-      "sha256": "d14aa0e14ac50299f86d9c566fdfa491607b37d3a6b53c1e0e0ebd33b63e195e",
-      "trossos": [
-        {
-          "name": "cobertura-operadors.bin.00",
-          "size": 503085,
-          "sha256": "d14aa0e14ac50299f86d9c566fdfa491607b37d3a6b53c1e0e0ebd33b63e195e"
-        }
-      ],
-      "font": "SETELECO, Ministeri per a la Transformació Digital, Mapa de Servicios de Banda Ancha Móvil, presència 4G declarada per operador (extret de Camins v78 #v1011cob-ops-data, zlib 4 bits)"
+     "name": "vials-carreteres.bin.00",
+     "size": 2378867,
+     "sha256": "7fa4ce0704bd68b3520af38155fc9ff203ed2d8e2f1085d1ed5ab9683a325a17"
     }
-  ]
+   ],
+   "idx": {
+    "name": "idx-roads.json",
+    "size": 16433,
+    "sha256": "ce609dcbb95aa72b817cea227943d227c55a5feb63fc295536dca7d834a6947d",
+    "z": 12,
+    "rajoles": 676
+   },
+   "font": "paquets/vials-carreteres.bin + idx-roads.json (2026-12-31)"
+  },
+  {
+   "id": "vials-5000",
+   "version": "2026.12.31-dades1",
+   "dataDate": "2026-12-31",
+   "format": "bin-trossos",
+   "file": "vials-5000.bin",
+   "size": 17807185,
+   "sha256": "82eb94ea6f2f1fcbb54f5161453359e5d8a025e43ab56e68c7e0bcf62630f57e",
+   "trossos": [
+    {
+     "name": "vials-5000.bin.00",
+     "size": 8388608,
+     "sha256": "c62ed7990489020b3b5e995f7b743465eec5ae2fd14ad3d85044d28288a07c1b"
+    },
+    {
+     "name": "vials-5000.bin.01",
+     "size": 8388608,
+     "sha256": "3cac1277aef7eaeb1907933020b5ca4dc8b4883c6788f79d0f6315baedab4245"
+    },
+    {
+     "name": "vials-5000.bin.02",
+     "size": 1029969,
+     "sha256": "9bfed5ed377e16ef3c7f5478a5b5a7bd258a93cdd512e4035635994a01b1f842"
+    }
+   ],
+   "idx": {
+    "name": "idx-5000.json",
+    "size": 18622,
+    "sha256": "09dac32004bac5e6dc698bfa640240b3dbc5c38c5108278cd16402ed5fff0092",
+    "z": 12,
+    "rajoles": 715
+   },
+   "font": "paquets/vials-5000.bin + idx-5000.json (2026-12-31)"
+  },
+  {
+   "id": "vials-contextmaps",
+   "version": "2026.12.31-dades1",
+   "dataDate": "2026-12-31",
+   "format": "bin-trossos",
+   "file": "vials-contextmaps.bin",
+   "size": 14567271,
+   "sha256": "2c0143133b535b32381daca55610961b3c8eaa463b1b40671df9dd2ebab2e0d5",
+   "trossos": [
+    {
+     "name": "vials-contextmaps.bin.00",
+     "size": 8388608,
+     "sha256": "2bf7409ccaa1444d324e600844927a304f04bea7292d6ad7b384ff1f7f94f1d6"
+    },
+    {
+     "name": "vials-contextmaps.bin.01",
+     "size": 6178663,
+     "sha256": "9b543a6d3d74b8d97be529aab7d041f9f0f49e1e77cfd8697a0ecd689ea7e83c"
+    }
+   ],
+   "idx": {
+    "name": "idx-cm.json",
+    "size": 18489,
+    "sha256": "a73d45892677cd8aa6664ecd98ae2299f989f6164943da86f78958351a89d909",
+    "z": 12,
+    "rajoles": 715
+   },
+   "font": "paquets/vials-contextmaps.bin + idx-cm.json (2026-12-31)"
+  },
+  {
+   "id": "vials-osm",
+   "version": "2026.12.31-dades1",
+   "dataDate": "2026-12-31",
+   "format": "bin-trossos",
+   "file": "vials-osm.bin",
+   "size": 10862273,
+   "sha256": "4479ed21a6f7e8b7667353d978f4a20ae27a305648a0d4deb2990faf1b31a0d7",
+   "trossos": [
+    {
+     "name": "vials-osm.bin.00",
+     "size": 8388608,
+     "sha256": "df4fa80ef40f3b4cb14db32f070bed015049de6a9c0aaffd6e6f40fb94b492b3"
+    },
+    {
+     "name": "vials-osm.bin.01",
+     "size": 2473665,
+     "sha256": "7ff1f3f34d29346f4c72c2a24b94339d9dd38869975c734b655a4dcd9d563fa4"
+    }
+   ],
+   "idx": {
+    "name": "idx-osm.json",
+    "size": 18198,
+    "sha256": "b4ff88429a6d1e131834b5c4276245167295a1855d0b29f21dba98b017f089f2",
+    "z": 12,
+    "rajoles": 711
+   },
+   "font": "paquets/vials-osm.bin + idx-osm.json (2026-12-31)"
+  },
+  {
+   "id": "senders",
+   "version": "2026.12.31-dades1",
+   "dataDate": "2026-12-31",
+   "format": "json-embolcall",
+   "size": 945940,
+   "sha256": "e42bc98da418955280d8592e49fefebc9a8f1f51f1b579724376729154c215b8",
+   "trossos": [
+    {
+     "name": "senders.json",
+     "size": 945940,
+     "sha256": "e42bc98da418955280d8592e49fefebc9a8f1f51f1b579724376729154c215b8"
+    }
+   ],
+   "font": "Camins_v77.html script camSenders69 (dades OSM GR/PR/SL de la v69, extretes 2026-12-31; data original OSM no consta a l'HTML)"
+  },
+  {
+   "id": "cims",
+   "version": "2026.12.31-dades1",
+   "dataDate": "2026-12-31",
+   "format": "json-embolcall",
+   "size": 852566,
+   "sha256": "03a9597a79ea09c10cf433ead3fc7eae52e88d42cef8301f4bd5175af857bba7",
+   "trossos": [
+    {
+     "name": "cims.json",
+     "size": 852566,
+     "sha256": "03a9597a79ea09c10cf433ead3fc7eae52e88d42cef8301f4bd5175af857bba7"
+    }
+   ],
+   "font": "OSM 2026-12-31 amb franja de fora de Catalunya (Canigó inclòs), llista [nom,altitud,lat,lng,tipus]"
+  },
+  {
+   "id": "relleu-fi",
+   "version": "2026.12.31-dades2",
+   "dataDate": "2026-12-31",
+   "format": "bin-trossos",
+   "file": "relleu-fi.bin",
+   "size": 28110343,
+   "sha256": "0e3108bdff7ff9757b4c41b756ef3071e236f74c751b52c94b458ba99f1fbe06",
+   "trossos": [
+    {
+     "name": "relleu-fi.bin.00",
+     "size": 8388608,
+     "sha256": "3aba831c4583436e04f35681a958054e2afb521cc297d104f27305116fe92b37"
+    },
+    {
+     "name": "relleu-fi.bin.01",
+     "size": 8388608,
+     "sha256": "ac4264e78a71c0504fd795407486cf61f97cdf8175e20af88786980b1710d3bc"
+    },
+    {
+     "name": "relleu-fi.bin.02",
+     "size": 8388608,
+     "sha256": "1fa1cb9dd4fcad9a004db04dcb9182b5fe3d9efd924f6458f3a329a331a9ab45"
+    },
+    {
+     "name": "relleu-fi.bin.03",
+     "size": 2944519,
+     "sha256": "d27ee2ad42f295f6815246280508ee1776ad472ddd77f430b75eb866366cfb7f"
+    }
+   ],
+   "font": "Rajoles de pendent/altitud 25 m extretes de Camins v78 (#slo25)"
+  },
+  {
+   "id": "toponims",
+   "version": "2026.12.31-dades2",
+   "dataDate": "2026-12-31",
+   "format": "bin-trossos",
+   "file": "toponims.bin",
+   "size": 4346688,
+   "sha256": "24d044c052c6f55c64e04cfc4c3e5218af44f11f6415a03a398a4205451833bd",
+   "trossos": [
+    {
+     "name": "toponims.bin.00",
+     "size": 4346688,
+     "sha256": "24d044c052c6f55c64e04cfc4c3e5218af44f11f6415a03a398a4205451833bd"
+    }
+   ],
+   "font": "Topònims extrets de Camins v78 (#v992topo, deflate)"
+  },
+  {
+   "id": "punts-interes",
+   "version": "2026.12.31-dades2",
+   "dataDate": "2026-12-31",
+   "format": "bin-trossos",
+   "file": "punts-interes.bin",
+   "size": 1839074,
+   "sha256": "4e642324f1811553f3682a376516cca6c2f3f5a14537a89d664a0414a02f80d0",
+   "trossos": [
+    {
+     "name": "punts-interes.bin.00",
+     "size": 1839074,
+     "sha256": "4e642324f1811553f3682a376516cca6c2f3f5a14537a89d664a0414a02f80d0"
+    }
+   ],
+   "font": "OpenStreetMap contributors (ODbL), Geofabrik cataluna-261218, punts d'interès v2 (extret de Camins v78 #v970poi, deflate)"
+  },
+  {
+   "id": "fotos",
+   "version": "2026.12.31-dades2",
+   "dataDate": "2026-12-31",
+   "format": "bin-trossos",
+   "file": "fotos.bin",
+   "size": 235786,
+   "sha256": "97b24af640ef168f8a5d04bcfcac1910c3f329bcc0f3c707dcaab77b1e8cbd08",
+   "trossos": [
+    {
+     "name": "fotos.bin.00",
+     "size": 235786,
+     "sha256": "97b24af640ef168f8a5d04bcfcac1910c3f329bcc0f3c707dcaab77b1e8cbd08"
+    }
+   ],
+   "font": "OpenStreetMap contributors (ODbL), Geofabrik cataluna-261218, referències de foto Wikimedia/Wikidata (extret de Camins v78 #v1046foto, deflate)"
+  },
+  {
+   "id": "cobertura",
+   "version": "2026.12.31-dades2",
+   "dataDate": "2026-12-31",
+   "format": "bin-trossos",
+   "file": "cobertura.bin",
+   "size": 274487,
+   "sha256": "0d1035bcd398895556f1886a49259cd3bac3dd39142775b0841c7e011df090e6",
+   "trossos": [
+    {
+     "name": "cobertura.bin.00",
+     "size": 274487,
+     "sha256": "0d1035bcd398895556f1886a49259cd3bac3dd39142775b0841c7e011df090e6"
+    }
+   ],
+   "font": "CTTI Generalitat de Catalunya, Cobertura mòbil 112 (dades obertes 4tqz-ha5q, 2022), agregat a la malla de l'app (extret de Camins v78 #v1010cob-data, zlib 2 bits)"
+  },
+  {
+   "id": "cobertura-operadors",
+   "version": "2026.12.31-dades2",
+   "dataDate": "2026-12-31",
+   "format": "bin-trossos",
+   "file": "cobertura-operadors.bin",
+   "size": 503085,
+   "sha256": "d14aa0e14ac50299f86d9c566fdfa491607b37d3a6b53c1e0e0ebd33b63e195e",
+   "trossos": [
+    {
+     "name": "cobertura-operadors.bin.00",
+     "size": 503085,
+     "sha256": "d14aa0e14ac50299f86d9c566fdfa491607b37d3a6b53c1e0e0ebd33b63e195e"
+    }
+   ],
+   "font": "SETELECO, Ministeri per a la Transformació Digital, Mapa de Servicios de Banda Ancha Móvil, presència 4G declarada per operador (extret de Camins v78 #v1011cob-ops-data, zlib 4 bits)"
+  },
+  {
+   "id": "terreny",
+   "version": "2027.01.01-dades3",
+   "dataDate": "2027-01-01",
+   "format": "bin-trossos",
+   "file": "terreny.bin",
+   "size": 12526583,
+   "sha256": "db83b227306ab9d02186174a6b0ac58720938f1df827822e13bc1a015f0fe2cf",
+   "trossos": [
+    {
+     "name": "terreny.bin.00",
+     "size": 8388608,
+     "sha256": "0e2ca5d63d81c0c622566d58e99f8c9f0be4b02dd70ee2b2107ed2c27ca09a27"
+    },
+    {
+     "name": "terreny.bin.01",
+     "size": 4137975,
+     "sha256": "77aa1a6e8631250e85305aae347a945dde81562b1431bae9dd56806821562dd9"
+    }
+   ],
+   "font": "Malla de terreny de 100 m de l'app (altitud, orientació i pendent), extreta de Camins v79 (#griddata) i comprimida amb zlib"
+  }
+ ]
 }
