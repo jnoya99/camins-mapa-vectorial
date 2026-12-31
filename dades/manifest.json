@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.31-dades1",
+  "version": "2026.12.31-dades2",
   "dataDate": "2026-12-31",
   "paquets": [
     {
@@ -149,6 +149,123 @@
         }
       ],
       "font": "OSM 2026-12-31 amb franja de fora de Catalunya (Canigó inclòs), llista [nom,altitud,lat,lng,tipus]"
+    },
+    {
+      "id": "relleu-fi",
+      "version": "2026.12.31-dades2",
+      "dataDate": "2026-12-31",
+      "format": "bin-trossos",
+      "file": "relleu-fi.bin",
+      "size": 28110343,
+      "sha256": "0e3108bdff7ff9757b4c41b756ef3071e236f74c751b52c94b458ba99f1fbe06",
+      "trossos": [
+        {
+          "name": "relleu-fi.bin.00",
+          "size": 8388608,
+          "sha256": "3aba831c4583436e04f35681a958054e2afb521cc297d104f27305116fe92b37"
+        },
+        {
+          "name": "relleu-fi.bin.01",
+          "size": 8388608,
+          "sha256": "ac4264e78a71c0504fd795407486cf61f97cdf8175e20af88786980b1710d3bc"
+        },
+        {
+          "name": "relleu-fi.bin.02",
+          "size": 8388608,
+          "sha256": "1fa1cb9dd4fcad9a004db04dcb9182b5fe3d9efd924f6458f3a329a331a9ab45"
+        },
+        {
+          "name": "relleu-fi.bin.03",
+          "size": 2944519,
+          "sha256": "d27ee2ad42f295f6815246280508ee1776ad472ddd77f430b75eb866366cfb7f"
+        }
+      ],
+      "font": "Rajoles de pendent/altitud 25 m extretes de Camins v78 (#slo25)"
+    },
+    {
+      "id": "toponims",
+      "version": "2026.12.31-dades2",
+      "dataDate": "2026-12-31",
+      "format": "bin-trossos",
+      "file": "toponims.bin",
+      "size": 4346688,
+      "sha256": "24d044c052c6f55c64e04cfc4c3e5218af44f11f6415a03a398a4205451833bd",
+      "trossos": [
+        {
+          "name": "toponims.bin.00",
+          "size": 4346688,
+          "sha256": "24d044c052c6f55c64e04cfc4c3e5218af44f11f6415a03a398a4205451833bd"
+        }
+      ],
+      "font": "Topònims extrets de Camins v78 (#v992topo, deflate)"
+    },
+    {
+      "id": "punts-interes",
+      "version": "2026.12.31-dades2",
+      "dataDate": "2026-12-31",
+      "format": "bin-trossos",
+      "file": "punts-interes.bin",
+      "size": 1839074,
+      "sha256": "4e642324f1811553f3682a376516cca6c2f3f5a14537a89d664a0414a02f80d0",
+      "trossos": [
+        {
+          "name": "punts-interes.bin.00",
+          "size": 1839074,
+          "sha256": "4e642324f1811553f3682a376516cca6c2f3f5a14537a89d664a0414a02f80d0"
+        }
+      ],
+      "font": "OpenStreetMap contributors (ODbL), Geofabrik cataluna-261218, punts d'interès v2 (extret de Camins v78 #v970poi, deflate)"
+    },
+    {
+      "id": "fotos",
+      "version": "2026.12.31-dades2",
+      "dataDate": "2026-12-31",
+      "format": "bin-trossos",
+      "file": "fotos.bin",
+      "size": 235786,
+      "sha256": "97b24af640ef168f8a5d04bcfcac1910c3f329bcc0f3c707dcaab77b1e8cbd08",
+      "trossos": [
+        {
+          "name": "fotos.bin.00",
+          "size": 235786,
+          "sha256": "97b24af640ef168f8a5d04bcfcac1910c3f329bcc0f3c707dcaab77b1e8cbd08"
+        }
+      ],
+      "font": "OpenStreetMap contributors (ODbL), Geofabrik cataluna-261218, referències de foto Wikimedia/Wikidata (extret de Camins v78 #v1046foto, deflate)"
+    },
+    {
+      "id": "cobertura",
+      "version": "2026.12.31-dades2",
+      "dataDate": "2026-12-31",
+      "format": "bin-trossos",
+      "file": "cobertura.bin",
+      "size": 274487,
+      "sha256": "0d1035bcd398895556f1886a49259cd3bac3dd39142775b0841c7e011df090e6",
+      "trossos": [
+        {
+          "name": "cobertura.bin.00",
+          "size": 274487,
+          "sha256": "0d1035bcd398895556f1886a49259cd3bac3dd39142775b0841c7e011df090e6"
+        }
+      ],
+      "font": "CTTI Generalitat de Catalunya, Cobertura mòbil 112 (dades obertes 4tqz-ha5q, 2022), agregat a la malla de l'app (extret de Camins v78 #v1010cob-data, zlib 2 bits)"
+    },
+    {
+      "id": "cobertura-operadors",
+      "version": "2026.12.31-dades2",
+      "dataDate": "2026-12-31",
+      "format": "bin-trossos",
+      "file": "cobertura-operadors.bin",
+      "size": 503085,
+      "sha256": "d14aa0e14ac50299f86d9c566fdfa491607b37d3a6b53c1e0e0ebd33b63e195e",
+      "trossos": [
+        {
+          "name": "cobertura-operadors.bin.00",
+          "size": 503085,
+          "sha256": "d14aa0e14ac50299f86d9c566fdfa491607b37d3a6b53c1e0e0ebd33b63e195e"
+        }
+      ],
+      "font": "SETELECO, Ministeri per a la Transformació Digital, Mapa de Servicios de Banda Ancha Móvil, presència 4G declarada per operador (extret de Camins v78 #v1011cob-ops-data, zlib 4 bits)"
     }
   ]
 }
