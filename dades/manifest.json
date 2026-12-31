@@ -1,0 +1,154 @@
+{
+  "version": "2026.12.31-dades1",
+  "dataDate": "2026-12-31",
+  "paquets": [
+    {
+      "id": "vials-carreteres",
+      "version": "2026.12.31-dades1",
+      "dataDate": "2026-12-31",
+      "format": "bin-trossos",
+      "file": "vials-carreteres.bin",
+      "size": 2378867,
+      "sha256": "7fa4ce0704bd68b3520af38155fc9ff203ed2d8e2f1085d1ed5ab9683a325a17",
+      "trossos": [
+        {
+          "name": "vials-carreteres.bin.00",
+          "size": 2378867,
+          "sha256": "7fa4ce0704bd68b3520af38155fc9ff203ed2d8e2f1085d1ed5ab9683a325a17"
+        }
+      ],
+      "idx": {
+        "name": "idx-roads.json",
+        "size": 16433,
+        "sha256": "ce609dcbb95aa72b817cea227943d227c55a5feb63fc295536dca7d834a6947d",
+        "z": 12,
+        "rajoles": 676
+      },
+      "font": "paquets/vials-carreteres.bin + idx-roads.json (2026-12-31)"
+    },
+    {
+      "id": "vials-5000",
+      "version": "2026.12.31-dades1",
+      "dataDate": "2026-12-31",
+      "format": "bin-trossos",
+      "file": "vials-5000.bin",
+      "size": 17807185,
+      "sha256": "82eb94ea6f2f1fcbb54f5161453359e5d8a025e43ab56e68c7e0bcf62630f57e",
+      "trossos": [
+        {
+          "name": "vials-5000.bin.00",
+          "size": 8388608,
+          "sha256": "c62ed7990489020b3b5e995f7b743465eec5ae2fd14ad3d85044d28288a07c1b"
+        },
+        {
+          "name": "vials-5000.bin.01",
+          "size": 8388608,
+          "sha256": "3cac1277aef7eaeb1907933020b5ca4dc8b4883c6788f79d0f6315baedab4245"
+        },
+        {
+          "name": "vials-5000.bin.02",
+          "size": 1029969,
+          "sha256": "9bfed5ed377e16ef3c7f5478a5b5a7bd258a93cdd512e4035635994a01b1f842"
+        }
+      ],
+      "idx": {
+        "name": "idx-5000.json",
+        "size": 18622,
+        "sha256": "09dac32004bac5e6dc698bfa640240b3dbc5c38c5108278cd16402ed5fff0092",
+        "z": 12,
+        "rajoles": 715
+      },
+      "font": "paquets/vials-5000.bin + idx-5000.json (2026-12-31)"
+    },
+    {
+      "id": "vials-contextmaps",
+      "version": "2026.12.31-dades1",
+      "dataDate": "2026-12-31",
+      "format": "bin-trossos",
+      "file": "vials-contextmaps.bin",
+      "size": 14567271,
+      "sha256": "2c0143133b535b32381daca55610961b3c8eaa463b1b40671df9dd2ebab2e0d5",
+      "trossos": [
+        {
+          "name": "vials-contextmaps.bin.00",
+          "size": 8388608,
+          "sha256": "2bf7409ccaa1444d324e600844927a304f04bea7292d6ad7b384ff1f7f94f1d6"
+        },
+        {
+          "name": "vials-contextmaps.bin.01",
+          "size": 6178663,
+          "sha256": "9b543a6d3d74b8d97be529aab7d041f9f0f49e1e77cfd8697a0ecd689ea7e83c"
+        }
+      ],
+      "idx": {
+        "name": "idx-cm.json",
+        "size": 18489,
+        "sha256": "a73d45892677cd8aa6664ecd98ae2299f989f6164943da86f78958351a89d909",
+        "z": 12,
+        "rajoles": 715
+      },
+      "font": "paquets/vials-contextmaps.bin + idx-cm.json (2026-12-31)"
+    },
+    {
+      "id": "vials-osm",
+      "version": "2026.12.31-dades1",
+      "dataDate": "2026-12-31",
+      "format": "bin-trossos",
+      "file": "vials-osm.bin",
+      "size": 10862273,
+      "sha256": "4479ed21a6f7e8b7667353d978f4a20ae27a305648a0d4deb2990faf1b31a0d7",
+      "trossos": [
+        {
+          "name": "vials-osm.bin.00",
+          "size": 8388608,
+          "sha256": "df4fa80ef40f3b4cb14db32f070bed015049de6a9c0aaffd6e6f40fb94b492b3"
+        },
+        {
+          "name": "vials-osm.bin.01",
+          "size": 2473665,
+          "sha256": "7ff1f3f34d29346f4c72c2a24b94339d9dd38869975c734b655a4dcd9d563fa4"
+        }
+      ],
+      "idx": {
+        "name": "idx-osm.json",
+        "size": 18198,
+        "sha256": "b4ff88429a6d1e131834b5c4276245167295a1855d0b29f21dba98b017f089f2",
+        "z": 12,
+        "rajoles": 711
+      },
+      "font": "paquets/vials-osm.bin + idx-osm.json (2026-12-31)"
+    },
+    {
+      "id": "senders",
+      "version": "2026.12.31-dades1",
+      "dataDate": "2026-12-31",
+      "format": "json-embolcall",
+      "size": 945940,
+      "sha256": "e42bc98da418955280d8592e49fefebc9a8f1f51f1b579724376729154c215b8",
+      "trossos": [
+        {
+          "name": "senders.json",
+          "size": 945940,
+          "sha256": "e42bc98da418955280d8592e49fefebc9a8f1f51f1b579724376729154c215b8"
+        }
+      ],
+      "font": "Camins_v77.html script camSenders69 (dades OSM GR/PR/SL de la v69, extretes 2026-12-31; data original OSM no consta a l'HTML)"
+    },
+    {
+      "id": "cims",
+      "version": "2026.12.31-dades1",
+      "dataDate": "2026-12-31",
+      "format": "json-embolcall",
+      "size": 852566,
+      "sha256": "03a9597a79ea09c10cf433ead3fc7eae52e88d42cef8301f4bd5175af857bba7",
+      "trossos": [
+        {
+          "name": "cims.json",
+          "size": 852566,
+          "sha256": "03a9597a79ea09c10cf433ead3fc7eae52e88d42cef8301f4bd5175af857bba7"
+        }
+      ],
+      "font": "OSM 2026-12-31 amb franja de fora de Catalunya (Canigó inclòs), llista [nom,altitud,lat,lng,tipus]"
+    }
+  ]
+}
